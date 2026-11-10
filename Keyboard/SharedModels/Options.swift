@@ -85,22 +85,20 @@ struct Options {
                 UserDefaults.standard.set(value, forKey: UserSettingsKey.CangjieVariant)
         }
 
-        nonisolated(unsafe) private(set) static var isEmojiSuggestionsOn: Bool = {
+        static func fetchEmojiSuggestionsState() -> Bool {
                 let savedValue: Int = UserDefaults.standard.integer(forKey: UserSettingsKey.EmojiSuggestions)
                 return savedValue != 2
-        }()
-        static func updateEmojiSuggestions(to isOn: Bool) {
-                isEmojiSuggestionsOn = isOn
+        }
+        static func saveEmojiSuggestionsState(to isOn: Bool) {
                 let value: Int = isOn ? 1 : 2
                 UserDefaults.standard.set(value, forKey: UserSettingsKey.EmojiSuggestions)
         }
 
-        nonisolated(unsafe) private(set) static var isEnglishSuggestionsOn: Bool = {
+        static func fetchEnglishSuggestionsState() -> Bool {
                 let savedValue: Int = UserDefaults.standard.integer(forKey: UserSettingsKey.EnglishSuggestions)
                 return savedValue != 2
-        }()
-        static func updateEnglishSuggestions(to isOn: Bool) {
-                isEnglishSuggestionsOn = isOn
+        }
+        static func saveEnglishSuggestionsState(to isOn: Bool) {
                 let value: Int = isOn ? 1 : 2
                 UserDefaults.standard.set(value, forKey: UserSettingsKey.EnglishSuggestions)
         }

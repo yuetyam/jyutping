@@ -711,8 +711,8 @@ final class KeyboardViewController: UIInputViewController, ObservableObject {
                 suggestionTask?.cancel()
                 let combos = pulses.keypadCombos
                 let isInputMemoryOn: Bool = Options.isInputMemoryOn
-                let isEmojiSuggestionsOn: Bool = Options.isEmojiSuggestionsOn
-                let isEnglishSuggestionsOn: Bool = Options.isEnglishSuggestionsOn
+                let isEmojiOn: Bool = isEmojiSuggestionsOn
+                let isEnglishOn: Bool = isEnglishSuggestionsOn
                 let commentForm: RomanizationForm = {
                         guard Options.commentScene == .all else { return .nothing }
                         return (Options.commentToneStyle == .noTones) ? .toneless : .full
@@ -720,10 +720,10 @@ final class KeyboardViewController: UIInputViewController, ObservableObject {
                 suggestionTask = Task.detached(priority: .high) { [weak self] in
                         guard let self else { return }
                         async let defined: [Lexicon] = queryDefinedCandidates(for: combos)
-                        async let texts: [Lexicon] = isEnglishSuggestionsOn ? Engine.queryPlainTexts(for: combos) : []
+                        async let texts: [Lexicon] = isEnglishOn ? Engine.queryPlainTexts(for: combos) : []
                         let segmentation = NineKeySegmenter.segment(combos)
                         async let memory: [Lexicon] = isInputMemoryOn ? InputMemory.nineKeySearch(combos: combos, segmentation: segmentation) : []
-                        async let symbols: [Lexicon] = isEmojiSuggestionsOn ? Engine.nineKeySearchSymbols(combos: combos, segmentation: segmentation) : []
+                        async let symbols: [Lexicon] = isEmojiOn ? Engine.nineKeySearchSymbols(combos: combos, segmentation: segmentation) : []
                         async let queried: [Lexicon] = NineKeyEngine.suggest(combos: combos, segmentation: segmentation)
                         let suggestions: [Candidate] = await Converter.dispatch(memory: memory, defined: defined, texts: texts, symbols: symbols, queried: queried, commentForm: commentForm, charset: characterStandard)
                         if Task.isCancelled.negative {
@@ -814,8 +814,8 @@ final class KeyboardViewController: UIInputViewController, ObservableObject {
                 let isPeculiar: Bool = events.contains(where: \.case.isCapitalized) || events.contains(where: { $0.keys.contains(where: \.isSyllableLetter.negative) })
                 let keySetArray: Array<Set<VirtualInputKey>> = events.map(\.keys)
                 let isInputMemoryOn: Bool = Options.isInputMemoryOn
-                let isEmojiSuggestionsOn: Bool = Options.isEmojiSuggestionsOn
-                let isEnglishSuggestionsOn: Bool = Options.isEnglishSuggestionsOn
+                let isEmojiOn: Bool = isEmojiSuggestionsOn
+                let isEnglishOn: Bool = isEnglishSuggestionsOn
                 let commentForm: RomanizationForm = {
                         guard Options.commentScene == .all else { return .nothing }
                         return (Options.commentToneStyle == .noTones) ? .toneless : .full
@@ -830,8 +830,8 @@ final class KeyboardViewController: UIInputViewController, ObservableObject {
                                         group.addTask {
                                                 let memory: [Lexicon] = isInputMemoryOn ? await InputMemory.suggest(keys, segmentation: segmentation, deepSearch: false) : []
                                                 let defined: [Lexicon] = await self.searchDefinedCandidates(for: keys)
-                                                let texts: [Lexicon] = isEnglishSuggestionsOn ? Engine.searchPlainTexts(for: keys) : []
-                                                let symbols: [Lexicon] = isEmojiSuggestionsOn ? Engine.searchSymbols(for: keys, segmentation: segmentation) : []
+                                                let texts: [Lexicon] = isEnglishOn ? Engine.searchPlainTexts(for: keys) : []
+                                                let symbols: [Lexicon] = isEmojiOn ? Engine.searchSymbols(for: keys, segmentation: segmentation) : []
                                                 let queried: [Lexicon] = Engine.suggest(keys, segmentation: segmentation, deepSearch: inputLength < 6)
                                                 return (memory, defined, texts, symbols, queried)
                                         }
@@ -873,8 +873,8 @@ final class KeyboardViewController: UIInputViewController, ObservableObject {
                 let events = pulses.basicEvents
                 let keys = events.map(\.key)
                 let isInputMemoryOn: Bool = Options.isInputMemoryOn
-                let isEmojiSuggestionsOn: Bool = Options.isEmojiSuggestionsOn
-                let isEnglishSuggestionsOn: Bool = Options.isEnglishSuggestionsOn
+                let isEmojiOn: Bool = isEmojiSuggestionsOn
+                let isEnglishOn: Bool = isEnglishSuggestionsOn
                 let commentForm: RomanizationForm = {
                         guard Options.commentScene == .all else { return .nothing }
                         return (Options.commentToneStyle == .noTones) ? .toneless : .full
@@ -882,10 +882,10 @@ final class KeyboardViewController: UIInputViewController, ObservableObject {
                 suggestionTask = Task.detached(priority: .high) { [weak self] in
                         guard let self else { return }
                         async let defined: [Lexicon] = searchDefinedCandidates(for: keys)
-                        async let texts: [Lexicon] = isEnglishSuggestionsOn ? Engine.searchPlainTexts(for: keys) : []
+                        async let texts: [Lexicon] = isEnglishOn ? Engine.searchPlainTexts(for: keys) : []
                         let segmentation = Segmenter.segment(keys)
                         async let memory: [Lexicon] = isInputMemoryOn ? InputMemory.suggest(keys, segmentation: segmentation) : []
-                        async let symbols: [Lexicon] = isEmojiSuggestionsOn ? Engine.searchSymbols(for: keys, segmentation: segmentation) : []
+                        async let symbols: [Lexicon] = isEmojiOn ? Engine.searchSymbols(for: keys, segmentation: segmentation) : []
                         async let queried: [Lexicon] = Engine.suggest(keys, segmentation: segmentation)
                         let suggestions = await Converter.dispatch(memory: memory, defined: defined, texts: texts, symbols: symbols, queried: queried, commentForm: commentForm, charset: characterStandard)
                         if Task.isCancelled.negative {
@@ -914,7 +914,7 @@ final class KeyboardViewController: UIInputViewController, ObservableObject {
                 guard allKeys.count > 1 else {
                         text2mark = joinedBufferTexts()
                         let defined = searchDefinedCandidates(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
-                        let texts: [Candidate] = Options.isEnglishSuggestionsOn.negative ? [] : Engine.searchPlainTexts(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
+                        let texts: [Candidate] = isEnglishSuggestionsOn.negative ? [] : Engine.searchPlainTexts(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
                         candidates = (defined + texts).distinct()
                         return
                 }
@@ -923,11 +923,11 @@ final class KeyboardViewController: UIInputViewController, ObservableObject {
                         return (Options.commentToneStyle == .noTones) ? .toneless : .full
                 }()
                 let keys = allKeys.dropFirst()
-                let isEnglishSuggestionsOn: Bool = Options.isEnglishSuggestionsOn
+                let isEnglishOn: Bool = isEnglishSuggestionsOn
                 suggestionTask = Task.detached(priority: .high) { [weak self] in
                         guard let self else { return }
                         async let defined = searchDefinedCandidates(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
-                        async let texts: [Candidate] = isEnglishSuggestionsOn.negative ? [] : Engine.searchPlainTexts(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
+                        async let texts: [Candidate] = isEnglishOn.negative ? [] : Engine.searchPlainTexts(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
                         let segmentation = PinyinSegmenter.segment(keys)
                         async let lookup = Engine.pinyinReverseLookup(keys, segmentation: segmentation).transformed(commentForm: commentForm, charset: characterStandard)
                         let suggestions = await (defined + texts + lookup).distinct()
@@ -964,18 +964,18 @@ final class KeyboardViewController: UIInputViewController, ObservableObject {
                 if isValidSequence.negative {
                         text2mark = joinedBufferTexts()
                         let defined = searchDefinedCandidates(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
-                        let texts: [Candidate] = Options.isEnglishSuggestionsOn.negative ? [] : Engine.searchPlainTexts(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
+                        let texts: [Candidate] = isEnglishSuggestionsOn.negative ? [] : Engine.searchPlainTexts(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
                         candidates = (defined + texts).distinct()
                 } else {
                         let commentForm: RomanizationForm = {
                                 guard Options.commentScene != .noneOfAll else { return .nothing }
                                 return (Options.commentToneStyle == .noTones) ? .toneless : .full
                         }()
-                        let isEnglishSuggestionsOn: Bool = Options.isEnglishSuggestionsOn
+                        let isEnglishOn: Bool = isEnglishSuggestionsOn
                         suggestionTask = Task.detached(priority: .high) { [weak self] in
                                 guard let self else { return }
                                 async let defined = searchDefinedCandidates(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
-                                async let texts: [Candidate] = isEnglishSuggestionsOn.negative ? [] : Engine.searchPlainTexts(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
+                                async let texts: [Candidate] = isEnglishOn.negative ? [] : Engine.searchPlainTexts(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
                                 async let lookup = Engine.cangjieReverseLookup(keys: keys, variant: cangjieVariant).transformed(commentForm: commentForm, charset: characterStandard)
                                 let suggestions = await (defined + texts + lookup).distinct()
                                 if Task.isCancelled.negative {
@@ -995,18 +995,18 @@ final class KeyboardViewController: UIInputViewController, ObservableObject {
                 if keys.isEmpty || StrokeVirtualKey.isValidStrokes(keys).negative {
                         text2mark = joinedBufferTexts()
                         let defined = searchDefinedCandidates(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
-                        let texts: [Candidate] = Options.isEnglishSuggestionsOn.negative ? [] : Engine.searchPlainTexts(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
+                        let texts: [Candidate] = isEnglishSuggestionsOn.negative ? [] : Engine.searchPlainTexts(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
                         candidates = (defined + texts).distinct()
                 } else {
                         let commentForm: RomanizationForm = {
                                 guard Options.commentScene != .noneOfAll else { return .nothing }
                                 return (Options.commentToneStyle == .noTones) ? .toneless : .full
                         }()
-                        let isEnglishSuggestionsOn: Bool = Options.isEnglishSuggestionsOn
+                        let isEnglishOn: Bool = isEnglishSuggestionsOn
                         suggestionTask = Task.detached(priority: .high) { [weak self] in
                                 guard let self else { return }
                                 async let defined = searchDefinedCandidates(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
-                                async let texts: [Candidate] = isEnglishSuggestionsOn.negative ? [] : Engine.searchPlainTexts(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
+                                async let texts: [Candidate] = isEnglishOn.negative ? [] : Engine.searchPlainTexts(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
                                 async let lookup = Engine.strokeReverseLookup(keys).transformed(commentForm: commentForm, charset: characterStandard)
                                 let suggestions = await (defined + texts + lookup).distinct()
                                 if Task.isCancelled.negative {
@@ -1028,18 +1028,18 @@ final class KeyboardViewController: UIInputViewController, ObservableObject {
                 if keys.isEmpty {
                         text2mark = joinedBufferTexts()
                         let defined = searchDefinedCandidates(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
-                        let texts: [Candidate] = Options.isEnglishSuggestionsOn.negative ? [] : Engine.searchPlainTexts(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
+                        let texts: [Candidate] = isEnglishSuggestionsOn.negative ? [] : Engine.searchPlainTexts(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
                         candidates = (defined + texts).distinct()
                 } else {
                         let commentForm: RomanizationForm = {
                                 guard Options.commentScene != .noneOfAll else { return .nothing }
                                 return (Options.commentToneStyle == .noTones) ? .toneless : .full
                         }()
-                        let isEnglishSuggestionsOn: Bool = Options.isEnglishSuggestionsOn
+                        let isEnglishOn: Bool = isEnglishSuggestionsOn
                         suggestionTask = Task.detached(priority: .high) { [weak self] in
                                 guard let self else { return }
                                 async let defined = searchDefinedCandidates(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
-                                async let texts: [Candidate] = isEnglishSuggestionsOn.negative ? [] : Engine.searchPlainTexts(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
+                                async let texts: [Candidate] = isEnglishOn.negative ? [] : Engine.searchPlainTexts(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
                                 let segmentation = Segmenter.segment(keys)
                                 async let lookup = Engine.structureReverseLookup(keys, segmentation: segmentation).transformed(commentForm: commentForm, charset: characterStandard)
                                 let suggestions = await (defined + texts + lookup).distinct()
@@ -1080,7 +1080,7 @@ final class KeyboardViewController: UIInputViewController, ObservableObject {
                         guard Options.commentScene != .noneOfAll else { return .nothing }
                         return (Options.commentToneStyle == .noTones) ? .toneless : .full
                 }()
-                let isEnglishSuggestionsOn: Bool = Options.isEnglishSuggestionsOn
+                let isEnglishOn: Bool = isEnglishSuggestionsOn
                 suggestionTask = Task.detached(priority: .high) { [weak self] in
                         guard let self else { return }
                         let segmentedKeys = Segmenter.bestSegmentedKeys(from: keySetArray)
@@ -1091,7 +1091,7 @@ final class KeyboardViewController: UIInputViewController, ObservableObject {
                                         let allKeys: [VirtualInputKey] = [VirtualInputKey.letterQ] + keys
                                         group.addTask {
                                                 let defined: [Candidate] = await self.searchDefinedCandidates(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
-                                                let texts: [Candidate] = isEnglishSuggestionsOn.negative ? [] : Engine.searchPlainTexts(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
+                                                let texts: [Candidate] = isEnglishOn.negative ? [] : Engine.searchPlainTexts(for: allKeys).map({ Candidate(text: $0.text, lexicon: $0) })
                                                 let queried: [Candidate] = await Engine.structureReverseLookup(keys, segmentation: segmentation).transformed(commentForm: commentForm, charset: self.characterStandard)
                                                 return (defined, texts, queried)
                                         }
@@ -1476,6 +1476,18 @@ final class KeyboardViewController: UIInputViewController, ObservableObject {
         func updateCangjieVariant(to variant: CangjieVariant) {
                 cangjieVariant = variant
                 Options.saveCangjieVariant(to: variant)
+        }
+
+        private lazy var isEmojiSuggestionsOn: Bool = Options.fetchEmojiSuggestionsState()
+        func updateEmojiSuggestionsState(to isOn: Bool) {
+                isEmojiSuggestionsOn = isOn
+                Options.saveEmojiSuggestionsState(to: isOn)
+        }
+
+        private lazy var isEnglishSuggestionsOn: Bool = Options.fetchEnglishSuggestionsState()
+        func updateEnglishSuggestionsState(to isOn: Bool) {
+                isEnglishSuggestionsOn = isOn
+                Options.saveEnglishSuggestionsState(to: isOn)
         }
 
 

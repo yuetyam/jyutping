@@ -29,8 +29,8 @@ struct SettingsView: View {
         @State private var traditionalCharacterStandard: CharacterStandard = Options.traditionalCharacterStandard
         @State private var useDedicatedStrokeLayout: Bool = StrokeLayout.fetchSavedLayout().isDedicated
         @State private var cangjieVariant: CangjieVariant = Options.fetchCangjieVariant()
-        @State private var isEmojiSuggestionsOn: Bool = Options.isEmojiSuggestionsOn
-        @State private var isEnglishSuggestionsOn: Bool = Options.isEnglishSuggestionsOn
+        @State private var isEmojiSuggestionsOn: Bool = Options.fetchEmojiSuggestionsState()
+        @State private var isEnglishSuggestionsOn: Bool = Options.fetchEnglishSuggestionsState()
         @State private var isTextReplacementsOn: Bool = Options.isTextReplacementsOn
         @State private var isCompatibleModeOn: Bool = Options.isCompatibleModeOn
         @State private var preferredLanguage: KeyboardDisplayLanguage = Options.preferredLanguage
@@ -301,12 +301,12 @@ struct SettingsView: View {
                                         Toggle("SettingsView.EmojiSuggestions.ToggleTitle", isOn: $isEmojiSuggestionsOn)
                                                 .onChange(of: isEmojiSuggestionsOn) { _, newState in
                                                         context.performAudioFeedback(.modify)
-                                                        Options.updateEmojiSuggestions(to: newState)
+                                                        context.updateEmojiSuggestionsState(to: newState)
                                                 }
                                         Toggle("SettingsView.EnglishSuggestions.ToggleTitle", isOn: $isEnglishSuggestionsOn)
                                                 .onChange(of: isEnglishSuggestionsOn) { _, newState in
                                                         context.performAudioFeedback(.modify)
-                                                        Options.updateEnglishSuggestions(to: newState)
+                                                        context.updateEnglishSuggestionsState(to: newState)
                                                 }
                                         Toggle("SettingsView.SystemLexicon.ToggleTitle", isOn: $isTextReplacementsOn)
                                                 .onChange(of: isTextReplacementsOn) { _, newState in
