@@ -11,7 +11,30 @@ struct ContentView: View {
         @State private var selection: Int = 0
 
         var body: some View {
-                if #available(iOS 18.0, visionOS 2.0, *) {
+                if #available(anyAppleOS 27.0, *) {
+                        TabView {
+                                Tab {
+                                        HomeView().scrollEdgeEffectStyle(.soft, for: .all)
+                                } label: {
+                                        Label("IOSTabView.NavigationTitle.Home", systemImage: "house").environment(\.symbolVariants, .none)
+                                }
+                                Tab {
+                                        JyutpingView().scrollEdgeEffectStyle(.soft, for: .all)
+                                } label: {
+                                        Label("IOSTabView.NavigationTitle.Jyutping", systemImage: "doc.text.magnifyingglass").environment(\.symbolVariants, .none)
+                                }
+                                Tab {
+                                        CantoneseView().scrollEdgeEffectStyle(.soft, for: .all)
+                                } label: {
+                                        Label("IOSTabView.NavigationTitle.Cantonese", systemImage: "globe.asia.australia").environment(\.symbolVariants, .none)
+                                }
+                                Tab {
+                                        AboutView().scrollEdgeEffectStyle(.soft, for: .all)
+                                } label: {
+                                        Label("IOSTabView.NavigationTitle.About", systemImage: "info.circle").environment(\.symbolVariants, .none)
+                                }
+                        }
+                } else if #available(iOS 18.0, visionOS 2.0, *) {
                         TabView {
                                 Tab {
                                         HomeView()
