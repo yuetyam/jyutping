@@ -19,6 +19,7 @@ struct SearchView: View {
         @State private var inputText: String = String.empty
         @State private var previousInputText: String = String.empty
         @State private var lexicons: [CantoneseLexicon] = []
+        @State private var dict1877Lexicons: [CantoDict1877Lexicon] = []
         @State private var yingWaaLexicons: [YingWaaLexicon] = []
         @State private var choHokLexicons: [ChoHokLexicon] = []
         @State private var fanWanLexicons: [FanWanLexicon] = []
@@ -37,6 +38,7 @@ struct SearchView: View {
                                         defer { animationState += 1 }
                                         guard trimmedInput.isNotEmpty else {
                                                 lexicons = []
+                                                dict1877Lexicons = []
                                                 yingWaaLexicons = []
                                                 choHokLexicons = []
                                                 fanWanLexicons = []
@@ -49,6 +51,7 @@ struct SearchView: View {
                                                 return characters
                                         }()
                                         lexicons = AppMaster.searchCantoneseLexicons(for: trimmedInput)
+                                        dict1877Lexicons = ideographicCharacters.compactMap({ CantoDict1877.search($0) })
                                         yingWaaLexicons = ideographicCharacters.compactMap({ YingWaa.search($0) })
                                         choHokLexicons = ideographicCharacters.compactMap({ ChoHok.search($0) })
                                         fanWanLexicons = ideographicCharacters.compactMap({ FanWan.search($0) })
@@ -58,6 +61,18 @@ struct SearchView: View {
                 ForEach(lexicons.indices, id: \.self) { index in
                         Section {
                                 LexiconView(lexicon: lexicons[index])
+                        }
+                        .textSelection(.enabled)
+                }
+                ForEach(dict1877Lexicons.indices, id: \.self) { index in
+                        Section {
+                                CantoDict1877LexiconSectionView(lexicon: dict1877Lexicons[index])
+                        } header: {
+                                ViewThatFits(in: .horizontal) {
+                                        Text(verbatim: "《粵英辭典》　歐德理 (Ernest John Eitel)　香港　1877").textCase(nil)
+                                        Text(verbatim: "《粵英辭典》　歐德理　1877　香港").textCase(nil)
+                                        Text(verbatim: "《粵英辭典》歐德理 1877 香港").textCase(nil)
+                                }
                         }
                         .textSelection(.enabled)
                 }

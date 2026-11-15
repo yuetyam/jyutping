@@ -12,6 +12,7 @@ struct AppDataPreparer {
                         group.addTask { await prepareJyutpingTable() }
                         group.addTask { await prepareCollocationTable() }
                         group.addTask { await prepareDictionaryTable() }
+                        group.addTask { await prepareDictionary1877Table() }
                         group.addTask { await prepareYingWaaTable() }
                         group.addTask { await prepareChoHokTable() }
                         group.addTask { await prepareFanWanTable() }
@@ -57,6 +58,9 @@ private extension AppDataPreparer {
                         "CREATE INDEX ix_collocation_unified ON collocation_table (word, romanization);",
 
                         "CREATE INDEX ix_dictionary_unified ON dictionary_table (word, romanization);",
+
+                        "CREATE INDEX ix_dict1877_code ON dict1877_table (code);",
+                        "CREATE INDEX ix_dict1877_romanization ON dict1877_table (romanization);",
 
                         "CREATE INDEX ix_yingwaa_code ON yingwaa_table (code);",
                         "CREATE INDEX ix_yingwaa_romanization ON yingwaa_table (romanization);",
@@ -153,6 +157,32 @@ private extension AppDataPreparer {
                         let values: String = valueBlocks.joined(separator: ", ")
                         insert(tableName: tableName, columns: columns, values: values)
                 }
+        }
+}
+private extension AppDataPreparer {
+        static func prepareDictionary1877Table() async {
+                let command: String = "CREATE TABLE dict1877_table (code INTEGER NOT NULL, word TEXT NOT NULL, romanization TEXT NOT NULL, pronunciation TEXT NOT NULL, interpretation TEXT NOT NULL);"
+                var statement: OpaquePointer? = nil
+                guard sqlite3_prepare_v2(database, command, -1, &statement, nil) == SQLITE_OK else { sqlite3_finalize(statement); return }
+                guard sqlite3_step(statement) == SQLITE_DONE else { sqlite3_finalize(statement); return }
+                sqlite3_finalize(statement)
+                let tableName: String = "dict1877_table"
+                let columns: String = "(code, word, romanization, pronunciation, interpretation)"
+                guard let url = Bundle.module.url(forResource: "dictionary1877", withExtension: "txt") else { return }
+                guard let content = try? String(contentsOf: url, encoding: .utf8) else { return }
+                let sourceLines: [String] = content.trimmingCharacters(in: .whitespacesAndNewlines).components(separatedBy: .newlines)
+                let valueBlocks = sourceLines.compactMap { sourceLine -> String? in
+                        let parts = sourceLine.split(separator: "\t")
+                        guard parts.count == 4 else { return nil }
+                        let word = parts[0]
+                        guard let code = word.first?.decimalCode else { return nil }
+                        let romanization = parts[1]
+                        let pronunciation = parts[2]
+                        let interpretation = parts[3]
+                        return "(\(code), '\(word)', '\(romanization)', '\(pronunciation)', '\(interpretation)')"
+                }
+                let values: String = valueBlocks.joined(separator: ", ")
+                insert(tableName: tableName, columns: columns, values: values)
         }
 }
 private extension AppDataPreparer {

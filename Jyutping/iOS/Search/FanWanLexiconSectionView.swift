@@ -37,18 +37,19 @@ struct FanWanPronunciationUnitView: View {
                                 Spacer()
                                 Speaker(entry.romanization).opacity(entry.romanization.isValidJyutpingSyllable ? 1 : 0)
                         }
-                        if let homophoneText {
-                                HStack(spacing: 2) {
-                                        Text(verbatim: "同音").font(.copilot).shallow()
-                                        Text.separator
-                                        Text(verbatim: homophoneText)
+                        VStack(alignment: .leading, spacing: 8) {
+                                if let homophoneText {
+                                        HStack(spacing: 2) {
+                                                Text(verbatim: "同音").font(.copilot).shallow()
+                                                Text.separator
+                                                Text(verbatim: homophoneText)
+                                        }
                                 }
-                                .padding(.bottom, 4)
-                        }
-                        HStack(alignment: .firstTextBaseline, spacing: 2) {
-                                Text(verbatim: "釋義").font(.copilot).shallow()
-                                Text.separator
-                                Text(verbatim: entry.interpretation)
+                                HStack(alignment: .firstTextBaseline, spacing: 2) {
+                                        Text(verbatim: "釋義").font(.copilot).shallow()
+                                        Text.separator
+                                        Text(verbatim: entry.interpretation)
+                                }
                         }
                 }
         }

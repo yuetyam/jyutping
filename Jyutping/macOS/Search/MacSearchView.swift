@@ -16,6 +16,7 @@ struct MacSearchView: View {
         @State private var previousSubmittedText: String = String.empty
 
         @State private var lexicons: [CantoneseLexicon] = []
+        @State private var dict1877Lexicons: [CantoDict1877Lexicon] = []
         @State private var yingWaaLexicons: [YingWaaLexicon] = []
         @State private var choHokLexicons: [ChoHokLexicon] = []
         @State private var fanWanLexicons: [FanWanLexicon] = []
@@ -28,6 +29,7 @@ struct MacSearchView: View {
                 let trimmedInput: String = text.trimmed()
                 guard trimmedInput.isNotEmpty else {
                         lexicons = []
+                        dict1877Lexicons = []
                         yingWaaLexicons = []
                         choHokLexicons = []
                         fanWanLexicons = []
@@ -44,6 +46,7 @@ struct MacSearchView: View {
                         return characters
                 }()
                 lexicons = AppMaster.searchCantoneseLexicons(for: trimmedInput)
+                dict1877Lexicons = ideographicCharacters.compactMap({ CantoDict1877.search($0) })
                 yingWaaLexicons = ideographicCharacters.compactMap({ YingWaa.search($0) })
                 choHokLexicons = ideographicCharacters.compactMap({ ChoHok.search($0) })
                 fanWanLexicons = ideographicCharacters.compactMap({ FanWan.search($0) })
@@ -84,6 +87,9 @@ struct MacSearchView: View {
                                         EmptyView().id(topID)
                                         ForEach(lexicons) {
                                                 CantoneseLexiconView(lexicon: $0)
+                                        }
+                                        ForEach(dict1877Lexicons) {
+                                                CantoDict1877LexiconView(lexicon: $0)
                                         }
                                         ForEach(yingWaaLexicons) {
                                                 YingWaaLexiconView(lexicon: $0)
