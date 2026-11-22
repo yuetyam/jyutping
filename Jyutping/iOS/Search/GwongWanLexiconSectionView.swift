@@ -7,10 +7,15 @@ import CommonExtensions
 struct GwongWanLexiconSectionView: View {
         let lexicon: GwongWanLexicon
         var body: some View {
-                WordTextLabel(word: lexicon.word)
-                ForEach(lexicon.units.indices, id: \.self) { index in
-                        GwongWanCharacterView(entry: lexicon.units[index])
+                Section {
+                        WordTextLabel(word: lexicon.word)
+                        ForEach(lexicon.units) {
+                                GwongWanCharacterView(entry: $0)
+                        }
+                } header: {
+                        Text(verbatim: "《大宋重修廣韻》　陳彭年等　北宋").textCase(nil)
                 }
+                .textSelection(.enabled)
         }
 }
 

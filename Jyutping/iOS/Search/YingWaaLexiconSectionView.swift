@@ -8,10 +8,19 @@ import Linguistics
 struct YingWaaLexiconSectionView: View {
         let lexicon: YingWaaLexicon
         var body: some View {
-                WordTextLabel(word: lexicon.word)
-                ForEach(lexicon.units.indices, id: \.self) { index in
-                        YingWaaPronunciationUnitView(entry: lexicon.units[index])
+                Section {
+                        WordTextLabel(word: lexicon.word)
+                        ForEach(lexicon.units) {
+                                YingWaaPronunciationUnitView(entry: $0)
+                        }
+                } header: {
+                        ViewThatFits(in: .horizontal) {
+                                Text(verbatim: "《英華分韻撮要》　衛三畏 (Samuel Wells Williams)　廣州　1856").textCase(nil)
+                                Text(verbatim: "《英華分韻撮要》　衛三畏　1856　廣州").textCase(nil)
+                                Text(verbatim: "《英華分韻撮要》衛三畏 1856 廣州").textCase(nil)
+                        }
                 }
+                .textSelection(.enabled)
         }
 }
 

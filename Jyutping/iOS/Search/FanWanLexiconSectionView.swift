@@ -8,10 +8,15 @@ import Linguistics
 struct FanWanLexiconSectionView: View {
         let lexicon: FanWanLexicon
         var body: some View {
-                WordTextLabel(word: lexicon.word)
-                ForEach(lexicon.units.indices, id: \.self) { index in
-                        FanWanPronunciationUnitView(entry: lexicon.units[index])
+                Section {
+                        WordTextLabel(word: lexicon.word)
+                        ForEach(lexicon.units) {
+                                FanWanPronunciationUnitView(entry: $0)
+                        }
+                } header: {
+                        Text(verbatim: "《分韻撮要》　佚名　廣州府　清初").textCase(nil)
                 }
+                .textSelection(.enabled)
         }
 }
 

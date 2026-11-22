@@ -51,70 +51,30 @@ struct SearchView: View {
                                                 return characters
                                         }()
                                         lexicons = AppMaster.searchCantoneseLexicons(for: trimmedInput)
-                                        dict1877Lexicons = ideographicCharacters.compactMap({ CantoDict1877.search($0) })
-                                        yingWaaLexicons = ideographicCharacters.compactMap({ YingWaa.search($0) })
-                                        choHokLexicons = ideographicCharacters.compactMap({ ChoHok.search($0) })
-                                        fanWanLexicons = ideographicCharacters.compactMap({ FanWan.search($0) })
-                                        gwongWanLexicons = ideographicCharacters.compactMap({ GwongWan.search($0) })
+                                        dict1877Lexicons = ideographicCharacters.compactMap(CantoDict1877.search(_:))
+                                        yingWaaLexicons = ideographicCharacters.compactMap(YingWaa.search(_:))
+                                        choHokLexicons = ideographicCharacters.compactMap(ChoHok.search(_:))
+                                        fanWanLexicons = ideographicCharacters.compactMap(FanWan.search(_:))
+                                        gwongWanLexicons = ideographicCharacters.compactMap(GwongWan.search(_:))
                                 }
                 }
-                ForEach(lexicons.indices, id: \.self) { index in
-                        Section {
-                                LexiconView(lexicon: lexicons[index])
-                        }
-                        .textSelection(.enabled)
+                ForEach(lexicons) {
+                        LexiconSectionView(lexicon: $0)
                 }
-                ForEach(dict1877Lexicons.indices, id: \.self) { index in
-                        Section {
-                                CantoDict1877LexiconSectionView(lexicon: dict1877Lexicons[index])
-                        } header: {
-                                ViewThatFits(in: .horizontal) {
-                                        Text(verbatim: "《粵英辭典》　歐德理 (Ernest John Eitel)　香港　1877").textCase(nil)
-                                        Text(verbatim: "《粵英辭典》　歐德理　1877　香港").textCase(nil)
-                                        Text(verbatim: "《粵英辭典》歐德理 1877 香港").textCase(nil)
-                                }
-                        }
-                        .textSelection(.enabled)
+                ForEach(dict1877Lexicons) {
+                        CantoDict1877LexiconSectionView(lexicon: $0)
                 }
-                ForEach(yingWaaLexicons.indices, id: \.self) { index in
-                        Section {
-                                YingWaaLexiconSectionView(lexicon: yingWaaLexicons[index])
-                        } header: {
-                                ViewThatFits(in: .horizontal) {
-                                        Text(verbatim: "《英華分韻撮要》　衛三畏 (Samuel Wells Williams)　廣州　1856").textCase(nil)
-                                        Text(verbatim: "《英華分韻撮要》　衛三畏　1856　廣州").textCase(nil)
-                                        Text(verbatim: "《英華分韻撮要》衛三畏 1856 廣州").textCase(nil)
-                                }
-                        }
-                        .textSelection(.enabled)
+                ForEach(yingWaaLexicons) {
+                        YingWaaLexiconSectionView(lexicon: $0)
                 }
-                ForEach(choHokLexicons.indices, id: \.self) { index in
-                        Section {
-                                ChoHokLexiconSectionView(lexicon: choHokLexicons[index])
-                        } header: {
-                                ViewThatFits(in: .horizontal) {
-                                        Text(verbatim: "《初學粵音切要》　湛約翰 (John Chalmers)　香港　1855").textCase(nil)
-                                        Text(verbatim: "《初學粵音切要》　湛約翰　1855　香港").textCase(nil)
-                                        Text(verbatim: "《初學粵音切要》湛約翰 1855 香港").textCase(nil)
-                                }
-                        }
-                        .textSelection(.enabled)
+                ForEach(choHokLexicons) {
+                        ChoHokLexiconSectionView(lexicon: $0)
                 }
-                ForEach(fanWanLexicons.indices, id: \.self) { index in
-                        Section {
-                                FanWanLexiconSectionView(lexicon: fanWanLexicons[index])
-                        } header: {
-                                Text(verbatim: "《分韻撮要》　佚名　廣州府　清初").textCase(nil)
-                        }
-                        .textSelection(.enabled)
+                ForEach(fanWanLexicons) {
+                        FanWanLexiconSectionView(lexicon: $0)
                 }
-                ForEach(gwongWanLexicons.indices, id: \.self) { index in
-                        Section {
-                                GwongWanLexiconSectionView(lexicon: gwongWanLexicons[index])
-                        } header: {
-                                Text(verbatim: "《大宋重修廣韻》　陳彭年等　北宋").textCase(nil)
-                        }
-                        .textSelection(.enabled)
+                ForEach(gwongWanLexicons) {
+                        GwongWanLexiconSectionView(lexicon: $0)
                 }
         }
 }

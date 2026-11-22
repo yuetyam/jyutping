@@ -8,10 +8,19 @@ import Linguistics
 struct CantoDict1877LexiconSectionView: View {
         let lexicon: CantoDict1877Lexicon
         var body: some View {
-                WordTextLabel(word: lexicon.word)
-                ForEach(lexicon.units.indices, id: \.self) { index in
-                        Dict1877PronunciationUnitView(entry: lexicon.units[index])
+                Section {
+                        WordTextLabel(word: lexicon.word)
+                        ForEach(lexicon.units) {
+                                Dict1877PronunciationUnitView(entry: $0)
+                        }
+                } header: {
+                        ViewThatFits(in: .horizontal) {
+                                Text(verbatim: "《粵英辭典》　歐德理 (Ernest John Eitel)　香港　1877").textCase(nil)
+                                Text(verbatim: "《粵英辭典》　歐德理　1877　香港").textCase(nil)
+                                Text(verbatim: "《粵英辭典》歐德理 1877 香港").textCase(nil)
+                        }
                 }
+                .textSelection(.enabled)
         }
 }
 

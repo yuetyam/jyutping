@@ -5,7 +5,17 @@ import CommonExtensions
 import AppDataSource
 import Linguistics
 
-struct LexiconView: View {
+struct LexiconSectionView: View {
+        let lexicon: CantoneseLexicon
+        var body: some View {
+                Section {
+                        LexiconView(lexicon: lexicon)
+                }
+                .textSelection(.enabled)
+        }
+}
+
+private struct LexiconView: View {
         let lexicon: CantoneseLexicon
         var body: some View {
                 HStack(spacing: 2) {
@@ -27,8 +37,8 @@ struct LexiconView: View {
                                 Speech.speak(lexicon.text, isRomanization: false)
                         }
                 }
-                ForEach(lexicon.pronunciations.indices, id: \.self) { index in
-                        PronunciationView(lexicon.pronunciations[index])
+                ForEach(lexicon.pronunciations) {
+                        PronunciationView($0)
                 }
                 if let definition = lexicon.unihanDefinition {
                         HStack(alignment: .firstTextBaseline, spacing: 2) {

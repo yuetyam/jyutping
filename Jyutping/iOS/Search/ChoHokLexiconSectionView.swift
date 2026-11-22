@@ -8,10 +8,19 @@ import Linguistics
 struct ChoHokLexiconSectionView: View {
         let lexicon: ChoHokLexicon
         var body: some View {
-                WordTextLabel(word: lexicon.word)
-                ForEach(lexicon.units.indices, id: \.self) { index in
-                        ChoHokPronunciationUnitView(entry: lexicon.units[index])
+                Section {
+                        WordTextLabel(word: lexicon.word)
+                        ForEach(lexicon.units) {
+                                ChoHokPronunciationUnitView(entry: $0)
+                        }
+                } header: {
+                        ViewThatFits(in: .horizontal) {
+                                Text(verbatim: "《初學粵音切要》　湛約翰 (John Chalmers)　香港　1855").textCase(nil)
+                                Text(verbatim: "《初學粵音切要》　湛約翰　1855　香港").textCase(nil)
+                                Text(verbatim: "《初學粵音切要》湛約翰 1855 香港").textCase(nil)
+                        }
                 }
+                .textSelection(.enabled)
         }
 }
 
