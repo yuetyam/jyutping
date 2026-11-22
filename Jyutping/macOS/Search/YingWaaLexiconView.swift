@@ -14,9 +14,9 @@ struct YingWaaLexiconView: View {
                                 .airy()
                         VStack(alignment: .leading) {
                                 WordDisplayLabel(word: lexicon.word)
-                                ForEach(lexicon.units.indices, id: \.self) { index in
+                                ForEach(lexicon.units) {
                                         Divider()
-                                        YingWaaView(entry: lexicon.units[index])
+                                        YingWaaView(entry: $0)
                                 }
                         }
                         .block()

@@ -13,9 +13,9 @@ struct GwongWanLexiconView: View {
                                 .airy()
                         VStack(alignment: .leading) {
                                 WordDisplayLabel(word: lexicon.word)
-                                ForEach(lexicon.units.indices, id: \.self) { index in
+                                ForEach(lexicon.units) {
                                         Divider()
-                                        GwongWanView(entry: lexicon.units[index])
+                                        GwongWanView(entry: $0)
                                 }
                         }
                         .block()

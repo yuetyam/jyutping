@@ -23,9 +23,9 @@ struct CantoneseLexiconView: View {
                                         Speech.speak(lexicon.text, isRomanization: false)
                                 }
                         }
-                        ForEach(lexicon.pronunciations.indices, id: \.self) { index in
+                        ForEach(lexicon.pronunciations) {
                                 Divider()
-                                PronunciationView(lexicon.pronunciations[index])
+                                PronunciationView($0)
                         }
                         if let unihanDefinition = lexicon.unihanDefinition {
                                 Divider()

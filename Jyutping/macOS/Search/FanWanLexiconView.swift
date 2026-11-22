@@ -14,9 +14,9 @@ struct FanWanLexiconView: View {
                                 .airy()
                         VStack(alignment: .leading) {
                                 WordDisplayLabel(word: lexicon.word)
-                                ForEach(lexicon.units.indices, id: \.self) { index in
+                                ForEach(lexicon.units) {
                                         Divider()
-                                        FanWanView(entry: lexicon.units[index])
+                                        FanWanView(entry: $0)
                                 }
                         }
                         .block()

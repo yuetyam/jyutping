@@ -46,11 +46,11 @@ struct MacSearchView: View {
                         return characters
                 }()
                 lexicons = AppMaster.searchCantoneseLexicons(for: trimmedInput)
-                dict1877Lexicons = ideographicCharacters.compactMap({ CantoDict1877.search($0) })
-                yingWaaLexicons = ideographicCharacters.compactMap({ YingWaa.search($0) })
-                choHokLexicons = ideographicCharacters.compactMap({ ChoHok.search($0) })
-                fanWanLexicons = ideographicCharacters.compactMap({ FanWan.search($0) })
-                gwongWanLexicons = ideographicCharacters.compactMap({ GwongWan.search($0) })
+                dict1877Lexicons = ideographicCharacters.compactMap(CantoDict1877.search(_:))
+                yingWaaLexicons = ideographicCharacters.compactMap(YingWaa.search(_:))
+                choHokLexicons = ideographicCharacters.compactMap(ChoHok.search(_:))
+                fanWanLexicons = ideographicCharacters.compactMap(FanWan.search(_:))
+                gwongWanLexicons = ideographicCharacters.compactMap(GwongWan.search(_:))
         }
 
         var body: some View {

@@ -14,9 +14,9 @@ struct ChoHokLexiconView: View {
                                 .airy()
                         VStack(alignment: .leading) {
                                 WordDisplayLabel(word: lexicon.word)
-                                ForEach(lexicon.units.indices, id: \.self) { index in
+                                ForEach(lexicon.units) {
                                         Divider()
-                                        ChoHokView(entry: lexicon.units[index])
+                                        ChoHokView(entry: $0)
                                 }
                         }
                         .block()
