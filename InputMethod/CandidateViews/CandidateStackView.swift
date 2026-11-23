@@ -36,13 +36,14 @@ struct CandidateStackView: View {
                 case .reversedMonochrome: Color.textBackgroundColor
                 default: Color.white
                 }
+                let labelColors: LabelColors = LabelColors(backColor: Color.clear, foreColor: Color.primary, activeBackColor: highlightedBackColor, activeForeColor: highlightedTextColor)
                 switch pageOrientation {
                 case .horizontal:
                         HStack(alignment: commentStyle.horizontalPageAlignment, spacing: 0) {
                                 ForEach(context.displayCandidates.indices, id: \.self) { index in
                                         ZStack {
                                                 RoundedRectangle(cornerRadius: innerCornerRadius)
-                                                        .fill((index == highlightedIndex) ? highlightedBackColor : Color.clear)
+                                                        .fill((index == highlightedIndex) ? labelColors.activeBackColor : labelColors.backColor)
                                                 HorizontalPageCandidateLabel(
                                                         isHighlighted: index == highlightedIndex,
                                                         index: index,
@@ -54,7 +55,7 @@ struct CandidateStackView: View {
                                                         isLabelLastZero: isLabelLastZero,
                                                         compatibleMode: isCompatibleModeOn
                                                 )
-                                                .foregroundStyle((index == highlightedIndex) ? highlightedTextColor : Color.primary)
+                                                .foregroundStyle((index == highlightedIndex) ? labelColors.activeForeColor : labelColors.foreColor)
                                                 .padding(.vertical, 2)
                                                 .padding(.trailing, 3)
                                                 .padding(.horizontal, lineSpacing / 2.0)
@@ -77,7 +78,7 @@ struct CandidateStackView: View {
                                 ForEach(context.displayCandidates.indices, id: \.self) { index in
                                         ZStack(alignment: .leading) {
                                                 RoundedRectangle(cornerRadius: innerCornerRadius)
-                                                        .fill((index == highlightedIndex) ? highlightedBackColor : Color.clear)
+                                                        .fill((index == highlightedIndex) ? labelColors.activeBackColor : labelColors.backColor)
                                                 VerticalPageCandidateLabel(
                                                         isHighlighted: index == highlightedIndex,
                                                         index: index,
@@ -89,7 +90,7 @@ struct CandidateStackView: View {
                                                         isLabelLastZero: isLabelLastZero,
                                                         compatibleMode: isCompatibleModeOn
                                                 )
-                                                .foregroundStyle((index == highlightedIndex) ? highlightedTextColor : Color.primary)
+                                                .foregroundStyle((index == highlightedIndex) ? labelColors.activeForeColor : labelColors.foreColor)
                                                 .padding(.horizontal, 3)
                                                 .padding(.vertical, lineSpacing / 2.0)
                                                 .fixedSize()

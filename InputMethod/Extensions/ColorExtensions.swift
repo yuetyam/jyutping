@@ -1,5 +1,12 @@
 import SwiftUI
 
+struct LabelColors: Hashable, Sendable {
+        let backColor: Color
+        let foreColor: Color
+        let activeBackColor: Color
+        let activeForeColor: Color
+}
+
 extension Color {
         static var textBackgroundColor: Color { Color(nsColor: NSColor.textBackgroundColor) }
         static var textColor: Color { Color(nsColor: NSColor.textColor) }

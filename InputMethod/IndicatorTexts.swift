@@ -19,7 +19,7 @@ struct IndicatorTexts: Hashable, Identifiable {
                 } else if let index, let text = PresetConstant.optionsViewTexts[index] {
                         text
                 } else {
-                        "?"
+                        String.questionMark
                 }
                 self.isFlash = isFlash
                 self.identifier = identifier ?? index ?? Int.random(in: 1000..<10000)
@@ -73,8 +73,8 @@ struct IndicatorTexts: Hashable, Identifiable {
         static let quick5ReverseLookup = IndicatorTexts(short: "速", long: "速成五代反查粵拼", isFlash: false, identifier: 121)
         static let quick3ReverseLookup = IndicatorTexts(short: "速", long: "速成三代反查粵拼", isFlash: false, identifier: 122)
 
-        static let pinyinReverseLookup = IndicatorTexts(short: "拼", long: "普通話反查粵拼", isFlash: false, identifier: 211)
-        static let mutilatedPinyinReverseLookup = IndicatorTexts(short: "拼", long: "普通话反查粤拼", isFlash: false, identifier: 212)
+        static let pinyinReverseLookup = IndicatorTexts(short: "普", long: "普通話反查粵拼", isFlash: false, identifier: 211)
+        static let mutilatedPinyinReverseLookup = IndicatorTexts(short: "普", long: "普通话反查粤拼", isFlash: false, identifier: 212)
         static let strokeReverseLookup = IndicatorTexts(short: "筆", long: "筆畫反查粵拼", isFlash: false, identifier: 221)
-        static let structureReverseLookup = IndicatorTexts(short: "字", long: "拆字反查粵拼", isFlash: false, identifier: 231)
+        static let structureReverseLookup = IndicatorTexts(short: "拆", long: "拆字反查粵拼", isFlash: false, identifier: 231)
 }
