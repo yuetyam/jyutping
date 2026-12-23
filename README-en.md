@@ -103,6 +103,7 @@ osascript -e 'tell application id "org.jyutping.inputmethod.Jyutping" to quit'
 ~~~
 
 ## Credits
+- [Sparkle](https://github.com/sparkle-project/Sparkle) (App update framework)
 - [Rime-Cantonese](https://github.com/rime/rime-cantonese) (Cantonese Lexicon)
 - [OpenCC](https://github.com/BYVoid/OpenCC) (Traditional-Simplified Character Conversion)
 - [JetBrains](https://www.jetbrains.com/) (Licenses for Open Source Development)

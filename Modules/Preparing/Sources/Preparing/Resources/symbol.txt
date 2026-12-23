@@ -718,7 +718,6 @@
 1	140000	1FAF6	比心	bei2 sam1
 1	110000	1F450	雙手	soeng1 sau2
 1	110000	1F64C	歡呼	fun1 fu1
-1	110000	1F64C	揚手	joeng4 sau2
 1	110000	1F44F	鼓掌	gu2 zoeng2
 1	110000	1F44F	掌聲	zoeng2 sing1
 1	110000	1F44F	好嘢	hou2 je5
@@ -938,6 +937,8 @@
 1	160000	1FAC6	指紋	zi2 man4
 1	160000	1FAC6	手紋	sau2 man4
 1	160000	1FAC6	手印	sau2 jan3
+1	160000	1FAC6	指模	zi2 mou4
+1	160000	1FAC6	手模	sau2 mou4
 1	110000	1F463	腳印	goek3 jan3
 1	110000	1F463	足印	zuk1 jan3
 1	110000	1F463	足跡	zuk1 zik1
@@ -1904,6 +1905,7 @@
 1	110000	1F392	書包	syu1 baau1
 1	110000	1F392	背包	bui3 baau1
 1	110000	1F392	雙肩包	soeng1 gin1 baau1
+1	110000	1F392	背囊	bui3 nong4
 1	110000	1F9F3	行李	hang4 lei5
 1	110000	1F9F3	行李箱	hang4 lei5 soeng1
 1	110000	1F9F3	篋	gip1
@@ -3323,6 +3325,7 @@
 4	110000	1F3C0	籃球	laam4 kau4
 4	110000	1F3C0	打波	daa2 bo1
 4	110000	1F3C0	打球	daa2 kau4
+4	110000	1F3C0	蔡徐坤	coi3 ceoi4 kwan1
 4	110000	1F3C8	美式橄欖球	mei5 sik1 gam2 laam5 kau4
 4	110000	1F3C8	橄欖球	gam2 laam5 kau4
 4	110000	26BE.FE0F	棒球	paang5 kau4
@@ -3805,9 +3808,7 @@
 5	110000	1F6F0	衛星	wai6 sing1
 5	110000	1F680	火箭	fo2 zin3
 5	110000	1F680	導彈	dou6 daan2
-5	110000	1F680	導彈	dou6 daan6
 5	110000	1F680	飛彈	fei1 daan2
-5	110000	1F680	飛彈	fei1 daan6
 5	110000	1F680	起飛	hei2 fei1
 5	110000	1F680	飛起	fei1 hei2
 5	110000	1F680	發射	faat3 se6
@@ -3933,15 +3934,23 @@
 5	110000	26FA.FE0F	野營	je5 jing4
 5	110000	1F6D6	茅屋	maau4 uk1
 5	110000	1F6D6	茅棚	maau4 paang4
-5	110000	1F3E0	住宅	zyu6 zaak6
+5	110000	1F3E0	房屋	fong4 uk1
+5	110000	1F3E0	屋頭	uk1 tau4
+5	110000	1F3E0	屋	uk1
 5	110000	1F3E0	住宅	zyu6 zaak2
 5	110000	1F3E0	住宅樓	zyu6 zaak2 lau4
-5	110000	1F3E0	住宅屋	zyu6 zaak2 zuk1
-5	110000	1F3E0	屋	uk1
 5	110000	1F3E0	屋企	uk1 kei2
+5	110000	1F3E0	住所	zyu6 so2
+5	110000	1F3E0	房舍	fong4 se3
+5	110000	1F3E0	樓房	lau4 fong4
+5	110000	1F3E0	家園	gaa1 jyun4
+5	110000	1F3E0	家	gaa1
+5	110000	1F3E0	房	fong2
 5	110000	1F3E1	別墅	bit6 seoi5
+5	110000	1F3E1	庭院	ting4 jyun2
+5	110000	1F3E1	家園	gaa1 jyun4
 5	110000	1F3D8	住宅區	zyu6 zaak2 keoi1
-5	110000	1F3D8	住宅區	zyu6 zaak6 keoi1
+5	110000	1F3D8	居住區	geoi1 zyu6 keoi1
 5	110000	1F3DA	廢棄房屋	fai3 hei3 fong4 uk1
 5	110000	1F3D7	塔吊	taap3 diu3
 5	110000	1F3D7	建築施工	gin3 zuk1 si1 gung1
@@ -3960,44 +3969,33 @@
 5	110000	1F3EC	百貨公司	baak3 fo3 gung1 si1
 5	110000	1F3EC	百貨大樓	baak3 fo3 daai6 lau4
 5	110000	1F3EC	百貨商店	baak3 fo3 soeng1 dim3
-5	110000	1F3E3	日本郵局	jat6 bun2 jau4 guk6
 5	110000	1F3E3	日本郵局	jat6 bun2 jau4 guk2
-5	110000	1F3E3	日式郵局	jat6 sik1 jau4 guk6
 5	110000	1F3E3	日式郵局	jat6 sik1 jau4 guk2
-5	110000	1F3E4	郵局	jau4 guk6
 5	110000	1F3E4	郵局	jau4 guk2
-5	110000	1F3E4	歐洲郵局	au1 zau1 jau4 guk6
 5	110000	1F3E4	歐洲郵局	au1 zau1 jau4 guk2
-5	110000	1F3E4	歐式郵局	au1 sik1 jau4 guk6
 5	110000	1F3E4	歐式郵局	au1 sik1 jau4 guk2
 5	110000	1F3E5	醫院	ji1 jyun2
 5	110000	1F3E6	銀行	ngan4 hong4
 5	110000	1F3E8	旅館	leoi5 gun2
 5	110000	1F3E8	賓館	ban1 gun2
-5	110000	1F3E8	客棧	haak3 zaan6
 5	110000	1F3E8	客棧	haak3 zaan2
 5	110000	1F3E8	飯店	faan6 dim3
 5	110000	1F3E8	酒店	zau2 dim3
 5	110000	1F3EA	便利店	bin6 lei6 dim3
+5	110000	1F3EA	士多	si6 do1
 5	110000	1F3EB	學校	hok6 haau6
 5	110000	1F3E9	愛情旅館	oi3 cing4 leoi5 gun2
 5	110000	1F3E9	戀愛旅館	lyun2 oi3 leoi5 gun2
 5	110000	1F3E9	情侶旅館	cing4 leoi5 leoi5 gun2
-5	110000	1F492	婚禮教堂	fan1 lai5 gaau3 tong4
 5	110000	1F492	婚禮教堂	fan1 lai5 gaau3 tong2
 5	110000	1F492	結婚典禮	git3 fan1 din2 lai5
 5	110000	1F3DB	古典建築	gu2 din2 gin3 zuk1
 5	110000	1F3DB	神廟	san4 miu2
-5	110000	1F3DB	神廟	san4 miu6
-5	110000	26EA.FE0F	基督教堂	gei1 duk1 gaau3 tong4
 5	110000	26EA.FE0F	基督教堂	gei1 duk1 gaau3 tong2
 5	110000	1F54C	清真寺	cing1 zan1 zi2
-5	110000	1F54C	清真寺	cing1 zan1 zi6
-5	110000	1F54C	伊斯蘭教堂	ji1 si1 laan4 gaau3 tong4
 5	110000	1F54C	伊斯蘭教堂	ji1 si1 laan4 gaau3 tong2
-5	110000	1F54D	猶太教堂	jau4 taai3 gaau3 tong4
 5	110000	1F54D	猶太教堂	jau4 taai3 gaau3 tong2
-5	110000	1F6D5	印度廟	jan3 dou6 miu6
+5	110000	1F6D5	印度廟	jan3 dou6 miu2
 5	110000	1F54B	克爾白	hak1 ji5 baak6
 5	110000	26E9	神社	san4 se5
 5	110000	26E9	日本神社	jat6 bun2 san4 se5
@@ -4013,7 +4011,6 @@
 5	110000	1F391	中秋	zung1 cau1
 5	110000	1F391	八月十五	baat3 jyut6 sap6 ng5
 5	110000	1F3DE	國家公園	gwok3 gaa1 gung1 jyun2
-5	110000	1F3DE	國家公園	gwok3 gaa1 gung1 jyun4
 5	110000	1F305	日出	jat6 ceot1
 5	110000	1F305	朝陽	ziu1 joeng4
 5	110000	1F304	日出	jat6 ceot1
@@ -5854,7 +5851,7 @@
 8	110000	1F1F9.1F1F0	托克勞	tok3 hak1 lou4
 8	110000	1F1F9.1F1F4	湯加	tong1 gaa1
 8	110000	1F1F9.1F1F9	千里達及多巴哥	cin1 lei5 daat6 kap6 do1 baa1 go1
-8	110000	1F1F9.1F1F3	突尼斯	dat6 nei5 si1
+8	110000	1F1F9.1F1F3	突尼斯	dat6 nei4 si1
 8	110000	1F1F9.1F1F7	土耳其	tou2 ji5 kei4
 8	110000	1F1F9.1F1F2	土庫曼斯坦	tou2 fu3 maan6 si1 taan2
 8	110000	1F1F9.1F1E8	特克斯及凱科斯	dak6 hak1 si1 kap6 hoi2 fo1 si1

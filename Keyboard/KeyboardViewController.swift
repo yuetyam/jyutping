@@ -479,7 +479,7 @@ final class KeyboardViewController: UIInputViewController, ObservableObject {
                                 return
                         }
                         guard inputStage.isBuffering else {
-                                let text: String = (keyboardCase == .uppercased) ? String.fullWidthSpace : String.space
+                                let text: String = keyboardCase.isUppercased ? String.fullWidthSpace : String.space
                                 textDocumentProxy.insertText(text)
                                 return
                         }

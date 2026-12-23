@@ -8154,7 +8154,7 @@
 唔忿氣	wu fen qi
 施施然	shi shi ran
 慳啲啦	qian di la
-眼甘甘	yan gan gan
+眼金金	yan jin jin
 得把口	de ba kou
 眼光光	yan guang guang
 大隻佬	da zhi lao
@@ -13095,7 +13095,7 @@
 種地	zhong di
 膠碟	jiao die
 謝謝	xie xie
-陀地	tuo di
+拖地	tuo di
 私己	si ji
 死佬	si lao
 收風	shou feng
@@ -13295,7 +13295,7 @@
 白頭髮	bai tou fa
 打書釘	da shu ding
 一二邊	yi er bian
-串串貢	chuan chuan gong
+吋吋貢	cun cun gong
 傾閒計	qing xian ji
 唔夠瞓	wu gou fen
 姑婆屋	gu po wu
@@ -16778,6 +16778,7 @@
 華裔	hua yi
 車龍	che long
 活人	huo ren
+就會	jiu hui
 酒會	jiu hui
 實體	shi ti
 溫和	wen he
@@ -18448,7 +18449,6 @@
 走先	zou xian
 剎那間	sha na jian
 飲下	yin xia
-紥	za
 攪到	jiao dao
 好衰	hao shuai
 嗬	he
@@ -19045,7 +19045,7 @@
 依偎	yi wei
 萬聖節	wan sheng jie
 滋潤	zi run
-魍	wang
+杧	mang
 爭吵	zheng chao
 重逢	zhong feng
 公式	gong shi
@@ -19850,7 +19850,6 @@
 無遺	wu yi
 皺起	zhou qi
 躍起	yue qi
-交給	jiao gei
 我輩	wo bei
 蘿莉	luo li
 挪	nuo
@@ -21070,7 +21069,6 @@
 茶座	cha zuo
 兩倍	liang bei
 生怕	sheng pa
-送給	song gei
 炎熱	yan re
 透出	tou chu
 調較	diao jiao
@@ -21283,7 +21281,7 @@
 風範	feng fan
 威猛	wei meng
 鰱	lian
-拖地	tuo di
+陀地	tuo di
 專有名詞	zhuan you ming ci
 牛排	niu pai
 劏開	tang kai
@@ -21479,7 +21477,6 @@
 報表	bao biao
 配套	pei tao
 算法	suan fa
-發給	fa gei
 簽訂	qian ding
 俸	feng
 芯片	xin pian
@@ -21614,7 +21611,6 @@
 樓盤	lou pan
 深圳市	shen zhen shi
 自行車	zi xing che
-折騰	zhe teng
 灌水	guan shui
 澳大利亞	ao da li ya
 衆人	zhong ren
@@ -21803,7 +21799,7 @@
 定製	ding zhi
 演示	yan shi
 開發區	kai fa qu
-吶	na
+鈉	na
 那個人	na ge ren
 省級	sheng ji
 一次性	yi ci xing
@@ -21814,7 +21810,6 @@
 檔次	dang ci
 市場經濟	shi chang jing ji
 挖掘	wa jue
-帶給	dai gei
 董事會	dong shi hui
 本本	ben ben
 瀋陽	shen yang
@@ -21945,7 +21940,6 @@
 享有	xiang you
 地域	di yu
 老鄉	lao xiang
-留給	liu gei
 盜賊	dao zei
 總監	zong jian
 匯率	hui lv
@@ -23052,7 +23046,6 @@
 博弈	bo yi
 數字電視	shu zi dian shi
 暱稱	ni cheng
-獻給	xian gei
 浮躁	fu zao
 塗料	tu liao
 溫馨提示	wen xin ti shi
@@ -23144,7 +23137,6 @@
 保溼	bao shi
 縣委	xian wei
 聽不懂	ting bu dong
-傳給	chuan gei
 創造性	chuang zao xing
 恰好	qia hao
 武警	wu jing
@@ -23492,7 +23484,6 @@
 患有	huan you
 星光	xing guang
 解碼	jie ma
-趙本山	zhao ben shan
 斷裂	duan lie
 線性	xian xing
 加點	jia dian
@@ -23531,7 +23522,6 @@
 整機	zheng ji
 脫落	tuo luo
 奔騰	ben teng
-寫給	xie gei
 紅外	hong wai
 妊娠	ren shen
 意識形態	yi shi xing tai
@@ -23714,7 +23704,6 @@
 自來水	zi lai shui
 試聽	shi ting
 請看	qing kan
-輸給	shu gei
 門將	men jiang
 二手車	er shou che
 恨不得	hen bu de
@@ -24035,7 +24024,7 @@
 更深	geng shen
 漲到	zhang dao
 藉着	ji zhe
-鈉	na
+吶	na
 預留	yu liu
 問世	wen shi
 放映	fang ying
@@ -26698,7 +26687,6 @@
 小布	xiao bu
 小布輸入法	xiao bu shu ru fa
 水杉輸入法	shui shan shu ru fa
-青簡輸入法	qing jian shu ru fa
 曦碼輸入法	xi ma shu ru fa
 偶像包袱	ou xiang bao fu
 零幀	ling zheng
@@ -26720,11 +26708,7 @@
 雙摺疊	shuang zhe die
 三摺疊	san zhe die
 田園犬	tian yuan quan
-李師師	li shi shi
-剪映	jian ying
 淚目	lei mu
-陪玩	pei wan
-準時寶	zhun shi bao
 生生不息	sheng sheng bu xi
 聲生不息	sheng sheng bu xi
 彩禮	cai li
@@ -27300,6 +27284,7 @@
 十幾萬	shi ji wan
 廿萬	nian wan
 廿幾萬	nian ji wan
+五十萬	wu shi wan
 幾十萬	ji shi wan
 幾百萬	ji bai wan
 一千萬	yi qian wan
@@ -29159,13 +29144,8 @@
 絲血反殺	si xue fan sha
 黑神話	hei shen hua
 黑神話悟空	hei shen hua wu kong
-黑馬騮	hei ma liu
 定身	ding shen
 定身術	ding shen shu
-棍式	gun shi
-劈棍	pi gun
-立棍	li gun
-戳棍	chuo gun
 影之刃	ying zhi ren
 影之刃零	ying zhi ren ling
 永劫無間	yong jie wu jian
@@ -31205,8 +31185,16 @@
 二三事	er san shi
 二三十	er san shi
 識唔識	shi wu shi
+我識唔識	wo shi wu shi
+我食唔食	wo shi wu shi
+你識	ni shi
+你食	ni shi
 你識唔識	ni shi wu shi
 你食唔食	ni shi wu shi
+佢識	qu shi
+佢食	qu shi
+佢識唔識	qu shi wu shi
+佢食唔食	qu shi wu shi
 閘桿	zha gan
 誤闖	wu chuang
 快咗	kuai zuo
@@ -31536,7 +31524,6 @@
 櫈椅	deng yi
 餐椅	can yi
 落雨好收衫	luo yu hao shou shan
-就會	jiu hui
 我就會	wo jiu hui
 你就會	ni jiu hui
 佢就會	qu jiu hui
@@ -32212,12 +32199,36 @@
 一直係	yi zhi xi
 一直都	yi zhi dou
 一直都係	yi zhi dou xi
+一直都有	yi zhi dou you
 按我	an wo
 按你	an ni
 按佢	an qu
 按我嘅	an wo kai
 按你嘅	an ni kai
 按佢嘅	an qu kai
+搞咩	gao mie
+勤音	qin yin
+勤力音	qin li yin
+唔撚係	wu nian xi
+唔撚係啩	wu nian xi gua
+質押	zhi ya
+紮髻	za ji
+紮頭髮	za tou fa
+偏好設置	pian hao she zhi
+偏好設定	pian hao she ding
+大波浪	da bo lang
+咪又係	mi you xi
+整咗	zheng zuo
+整咗個	zheng zuo ge
+相較於	xiang jiao yu
+想喺	xiang xi
+就會有	jiu hui you
+就會冇	jiu hui mao
+大於零	da yu ling
+小於零	xiao yu ling
+籌到	chou dao
+公𣚺	gong xiang
+半公𣚺	ban gong xiang
 頭頂光環	tou ding guang huan
 得意洋洋	de yi yang yang
 閃閃心	shan shan xin
@@ -33327,7 +33338,6 @@
 蜜桃	mi tao
 水蜜桃	shui mi tao
 桃子	tao zi
-杧	mang
 鳳梨	feng li
 地菠蘿	di bo luo
 椰青	ye qing
@@ -35526,6 +35536,8 @@
 吃喝	chi he
 喫欱	chi he
 立法會	li fa hui
+煠	zha
+烚	xia
 亞麻色	ya ma se
 鴨綠色	ya lv se
 暗灰	an hui
@@ -35795,6 +35807,7 @@
 不僅僅	bu jin jin
 濟南	ji nan
 扐	le
+玩到	wan dao
 看上去	kan shang qu
 前幾天	qian ji tian
 兔子	tu zi
@@ -35910,6 +35923,7 @@
 仲差	zhong cha
 一篇	yi pian
 一地	yi di
+紥	za
 埗	bu
 都想	dou xiang
 句話	ju hua
@@ -35925,6 +35939,8 @@
 我個樣	wo ge yang
 送到	song dao
 大眼	da yan
+又畀	you bi
+又被	you bei
 癡漢	chi han
 麼麼	me me
 註冊表	zhu ce biao
@@ -35976,6 +35992,7 @@
 彩電	cai dian
 看不起	kan bu qi
 幾年前	ji nian qian
+獻給	xian gei
 降到	jiang dao
 鍼灸	zhen jiu
 起勁	qi jin
@@ -35985,6 +36002,7 @@
 海淀	hai dian
 鬼子	gui zi
 即是	ji shi
+傳給	chuan gei
 不見得	bu jian de
 招商銀行	zhao shang yin xing
 與你	yu ni
@@ -36100,6 +36118,7 @@
 匣子	xia zi
 不夠	bu gou
 一棟	yi dong
+魍	wang
 閑	xian
 秉	bing
 埸	yi
@@ -41885,6 +41904,7 @@
 即位	ji wei
 危房	wei fang
 仁愛	ren ai
+交給	jiao gei
 五嶽	wu yue
 二字	er zi
 驥	ji
@@ -44967,6 +44987,7 @@
 反對黨	fan dui dang
 副總裁	fu zong cai
 冬奧會	dong ao hui
+魔芋	mo yu
 雨果	yu guo
 離休	li xiu
 閉着	bi zhe
@@ -54308,6 +54329,7 @@
 楊家將	yang jia jiang
 日月潭	ri yue tan
 散散步	san san bu
+持久性	chi jiu xing
 張居正	zhang ju zheng
 對角線	dui jiao xian
 姜子牙	jiang zi ya
@@ -56249,6 +56271,7 @@
 枕套	zhen tao
 曹植	cao zhi
 書簡	shu jian
+新官	xin guan
 文思	wen si
 散失	san shi
 擯棄	bin qi
@@ -57528,6 +57551,7 @@
 自留地	zi liu di
 自由式	zi you shi
 肩並肩	jian bing jian
+羅非魚	luo fei yu
 繼承權	ji cheng quan
 繼任者	ji ren zhe
 節氣門	jie qi men
@@ -59024,6 +59048,7 @@
 劉毅	liu yi
 刪改	shan gai
 刀刺	dao ci
+出浴	chu yu
 冰棒	bing bang
 促膝	cu xi
 來港	lai gang
@@ -61674,6 +61699,7 @@
 河西走廊	he xi zou lang
 欲蓋彌彰	yu gai mi zhang
 暴露無遺	bao lu wu yi
+新官上任	xin guan shang ren
 招搖過市	zhao yao guo shi
 招人喜歡	zhao ren xi huan
 愛屋及烏	ai wu ji wu
@@ -64378,6 +64404,7 @@
 肥鄉	fei xiang
 羅勒	luo lei
 總重	zong zhong
+網紅	wang hong
 網孔	wang kong
 粉白	fen bai
 節餘	jie yu
@@ -66241,7 +66268,6 @@
 千古恨	qian gu hen
 六角形	liu jiao xing
 傳家寶	chuan jia bao
-俾斯麥	bi si mai
 二噁英	er e ying
 黎川	li chuan
 麪肥	mian fei
@@ -66432,6 +66458,7 @@
 進度表	jin du biao
 跨年度	kua nian du
 贍養費	shan yang fei
+賣狗肉	mai gou rou
 費孝通	fei xiao tong
 豆芽菜	dou ya cai
 調味劑	diao wei ji
@@ -66682,6 +66709,7 @@
 核裁軍	he cai jun
 松北區	song bei qu
 晉文公	jin wen gong
+掛羊頭	gua yang tou
 山茱萸	shan zhu yu
 封閉性	feng bi xing
 安源區	an yuan qu
@@ -66966,6 +66994,7 @@
 遺孤	yi gu
 造次	zao ci
 通才	tong cai
+送給	song gei
 返晒	fan shai
 近路	jin lu
 趙括	zhao kuo
@@ -70220,7 +70249,6 @@
 嶅	ao
 偅	zhong
 長江後浪推前浪	zhang jiang hou lang tui qian lang
-新加坡國立大學	xin jia po guo li da xue
 抗震救災指揮部	kang zhen jiu zai zhi hui bu
 有統計學意義	you tong ji xue yi yi
 碳氫化合物	tan qing hua he wu
@@ -71939,7 +71967,6 @@
 縣名	xian ming
 統轄	tong xia
 統貨	tong huo
-給力	gei li
 糖脂	tang zhi
 籃圈	lan quan
 種薯	zhong shu
@@ -74290,6 +74317,7 @@
 玩火自焚	wan huo zi fen
 狼煙四起	lang yan si qi
 沖積平原	chong ji ping yuan
+比上不足	bi shang bu zu
 殺一儆百	sha yi jing bai
 武昌起義	wu chang qi yi
 標準規格	biao zhun gui ge
@@ -76322,7 +76350,6 @@
 呼倫湖	hu lun hu
 同甘苦	tong gan ku
 司馬炎	si ma yan
-司湯達	si tang da
 及格線	ji ge xian
 化妝室	hua zhuang shi
 動手腳	dong shou jiao
@@ -76689,6 +76716,7 @@
 爭名奪利	zheng ming duo li
 滴水穿石	di shui chuan shi
 滄海橫流	cang hai heng liu
+比下有餘	bi xia you yu
 次級貸款	ci ji dai kuan
 東巴文化	dong ba wen hua
 末梢神經	mo shao shen jing
@@ -77020,7 +77048,6 @@
 棚屋	peng wu
 桑日	sang ri
 月事	yue shi
-普氏	pu shi
 散碎	san sui
 敖廣	ao guang
 敕令	chi ling
@@ -80691,6 +80718,7 @@
 吸口	xi kou
 含氣	han qi
 古義	gu yi
+去尾	qu wei
 危境	wei jing
 包賠	bao pei
 六韜	liu tao
@@ -84234,7 +84262,6 @@
 挾天子以令諸侯	xie tian zi yi ling zhu hou
 節奏布魯斯	jie zou bu lu si
 無船承運人	wu chuan cheng yun ren
-殺雞給猴看	sha ji gei hou kan
 城市運動會	cheng shi yun dong hui
 國際單位制	guo ji dan wei zhi
 周瑜打黃蓋	zhou yu da huang gai
@@ -88394,7 +88421,6 @@
 唐武宗	tang wu zong
 原子數	yuan zi shu
 典型化	dian xing hua
-俾路支	bi lu zhi
 伯多祿	bo duo lu
 伍廷芳	wu ting fang
 中和劑	zhong he ji
@@ -91079,7 +91105,6 @@
 刺激劑	ci ji ji
 便捷化	bian jie hua
 亞砷酸	ya shen suan
-丹布朗	dan bu lang
 下半天	xia ban tian
 預試	yu shi
 順敘	shun xu
@@ -91118,6 +91143,7 @@
 搗弄	dao nong
 挑拔	tiao ba
 戡亂	kan luan
+幹員	gan yuan
 年載	nian zai
 審改	shen gai
 密縣	mi xian
@@ -92650,7 +92676,6 @@
 燃料循環	ran liao xun huan
 民權主義	min quan zhu yi
 有案可查	you an ke cha
-普氏野馬	pu shi ye ma
 敬業樂羣	jing ye le qun
 提克里特	ti ke li te
 庫侖定律	ku lun ding lv
@@ -94263,7 +94288,6 @@
 善惡不分	shan e bu fen
 反躬自問	fan gong zi wen
 全副精力	quan fu jing li
-俾路支省	bi lu zhi sheng
 仙山瓊閣	xian shan qiong ge
 予以照顧	yu yi zhao gu
 三次方程	san ci fang cheng
@@ -99188,7 +99212,6 @@
 立體聲	li ti sheng
 秋葉原	qiu ye yuan
 硬磁盤	ying ci pan
-眼金金	yan jin jin
 看不見	kan bu jian
 白飯魚	bai fan yu
 發窮惡	fa qiong e
@@ -99749,7 +99772,6 @@
 守夜	shou ye
 嬉戲	xi xi
 妖女	yao nv
-好串	hao chuan
 奢想	she xiang
 奔放	ben fang
 奇聞	qi wen
@@ -100697,7 +100719,6 @@
 瓥	li
 璶	jin
 犎	feng
-烚	xia
 槩	gai
 栵	lie
 扙	zhang
@@ -100830,7 +100851,6 @@
 佁	yi
 聰明一世糊塗一時	cong ming yi shi hu tu yi shi
 空中交通管制員	kong zhong jiao tong guan zhi yuan
-首爾國立大學	shou er guo li da xue
 國際特赦組織	guo ji te she zu zhi
 異卵雙胞胎	yi luan shuang bao tai
 不期然而然	bu qi ran er ran
@@ -104196,7 +104216,6 @@
 繨	da
 絑	zhu
 琫	beng
-煠	zha
 潫	wan
 櫽	yin
 梀	su
@@ -106406,7 +106425,6 @@
 廵	xun
 嵹	jiang
 尌	shu
-建立正式外交關係	jian li zheng shi wai jiao guan xi
 鷹爪翻子拳	ying zhao fan zi quan
 雙龍大裂谷	shuang long da lie gu
 腦力激盪法	nao li ji dang fa
@@ -107718,7 +107736,6 @@
 埨	lun
 儩	si
 金玉其表敗絮其中	jin yu qi biao bai xu qi zhong
-獨立中文筆會	du li zhong wen bi hui
 查戈斯羣島	cha ge si qun dao
 魯魚亥豕	lu yu hai shi
 電信網路	dian xin wang lu
@@ -109401,6 +109418,7 @@
 迎娶	ying qu
 轉好	zhuan hao
 輾過	zhan guo
+輸給	shu gei
 輪盤	lun pan
 輕敵	qing di
 軟禁	ruan jin
@@ -109624,6 +109642,7 @@
 異能	yi neng
 異母	yi mu
 略過	lue guo
+留給	liu gei
 留級	liu ji
 用刑	yong xing
 用下	yong xia
@@ -109968,6 +109987,7 @@
 射籃	she lan
 射燈	she deng
 封存	feng cun
+寫給	xie gei
 審犯	shen fan
 實屬	shi shu
 寒帶	han dai
@@ -110594,7 +110614,6 @@
 嫷	tuo
 叜	sou
 傽	zhang
-普氏立克次體	pu shi li ke ci ti
 非洲錐蟲病	fei zhou zhui chong bing
 核威懾政策	he wei she zheng ce
 鼎鐺玉石	ding dang yu shi
@@ -112354,6 +112373,7 @@
 聬	weng
 糮	xian
 硢	yu
+睤	bi
 睔	gun
 皏	peng
 瓝	bo
@@ -114173,7 +114193,6 @@
 簐	nian
 歋	ye
 捓	ye
-立氏立克次體	li shi li ke ci ti
 薩丁尼亞島	sa ding ni ya dao
 披頭四樂團	pi tou si le tuan
 諸子十家	zhu zi shi jia
@@ -115398,7 +115417,6 @@
 一兩次	yi liang ci
 龍體	long ti
 齋啡	zhai fei
-齊陰	qi yin
 齊名	qi ming
 鼻骨	bi gu
 鼓鼓	gu gu
@@ -115465,6 +115483,7 @@
 食譜	shi pu
 食草	shi cao
 食糖	shi tang
+食米	shi mi
 食神	shi shen
 食法	shi fa
 食客	shi ke
@@ -116551,6 +116570,7 @@
 干戈	gan ge
 幅射	fu she
 幅圖	fu tu
+帶給	dai gei
 師長	shi zhang
 差餉	cha xiang
 差利	cha li
@@ -117778,7 +117798,6 @@
 血液恐怖症	xue ye kong bu zheng
 瑣羅亞斯特	suo luo ya si te
 歐式幾何學	ou shi ji he xue
-持久性毒劑	chi jiu xing du ji
 二甲基胂酸	er jia ji shen suan
 類語辭典	lei yu ci dian
 雙週期性	shuang zhou qi xing
@@ -117931,7 +117950,6 @@
 槓刀	gang dao
 行善不欲人知	xing shan bu yu ren zhi
 當天事當天畢	dang tian shi dang tian bi
-斯托肯立石圈	si tuo ken li shi quan
 客西馬尼花園	ke xi ma ni hua yuan
 泡泡口香糖	pao pao kou xiang tang
 沙法維王朝	sha fa wei wang chao
@@ -118477,7 +118495,6 @@
 概念依存模型	gai nian yi cun mo xing
 元語言學意識	yuan yu yan xue yi shi
 生物活化性	sheng wu huo hua xing
-普氏小羚羊	pu shi xiao ling yang
 放射性煙羽	fang she xing yan yu
 對偶多面體	dui ou duo mian ti
 七帶石斑魚	qi dai shi ban yu
@@ -119790,6 +119807,7 @@
 白布	bai bu
 白字	bai zi
 白刃	bai ren
+發給	fa gei
 發福	fa fu
 發條	fa tiao
 發春	fa chun
@@ -120220,6 +120238,7 @@
 挑燈	tiao deng
 按理	an li
 指派	zhi pai
+指公	zhi gong
 拼盤	pin pan
 拼寫	pin xie
 拱衛	gong wei
@@ -120357,7 +120376,6 @@
 幽谷	you gu
 幼時	you shi
 幸免	xing mian
-平陰	ping yin
 平易	ping yi
 平分	ping fen
 幫會	bang hui
@@ -121532,7 +121550,6 @@
 閉圖象定理	bi tu xiang ding li
 重病特護區	zhong bing te hu qu
 男修道院長	nan xiu dao yuan zhang
-彈藥補給站	dan yao bu gei zhan
 常青藤八校	chang qing teng ba xiao
 局部連貫性	ju bu lian guan xing
 嗜酸乳干菌	shi suan ru gan jun
@@ -122310,6 +122327,7 @@
 有點慢	you dian man
 有限制	you xian zhi
 有道德	you dao de
+有義務	you yi wu
 有組織	you zu zhi
 有節奏	you jie zou
 有所謂	you suo wei
@@ -122408,6 +122426,8 @@
 司法廳	si fa ting
 可以去	ke yi qu
 古詩詞	gu shi ci
+又畀人	you bi ren
+又被人	you bei ren
 又有人	you you ren
 去去去	qu qu qu
 卵精巢	luan jing chao
@@ -122491,6 +122511,7 @@
 闊躡	kuo nie
 閃燈	shan deng
 長按	zhang an
+長弓	zhang gong
 鎮住	zhen zhu
 錦鯉	jin li
 金豬	jin zhu
@@ -122570,6 +122591,7 @@
 異象	yi xiang
 由我	you wo
 甩頭	shuai tou
+用錯	yong cuo
 用我	yong wo
 甜膩	tian ni
 甜橙	tian cheng
@@ -122875,7 +122897,6 @@
 撞擊式印表機	zhuang ji shi yin biao ji
 拋頭顱灑熱血	pao tou lu sa re xue
 張家長李家短	zhang jia zhang li jia duan
-建構正義理論	jian gou zheng yi li lun
 常規銅電話線	chang gui tong dian hua xian
 巧詐不如拙誠	qiao zha bu ru zhuo cheng
 宣誓供詞證明	xuan shi gong ci zheng ming
@@ -125238,6 +125259,7 @@
 仂語	le yu
 亮藍	liang lan
 交彙	jiao hui
+互㨃	hu dui
 二喬	er qiao
 亂道	luan dao
 乶下	fu xia
@@ -125266,6 +125288,7 @@
 一准	yi zhun
 一並	yi bing
 㹴犬	geng quan
+㨃人	dui ren
 𡻕	sui
 𡞵	huan
 𡒄	lan
@@ -129630,8 +129653,8 @@
 𠜱	pi
 䫌	pi
 䰦	pi
-䡟	pi
 䁹	bi
+䡟	pi
 㡦	pin
 䎙	pin
 㖹	pen
@@ -131374,7 +131397,6 @@
 阿伊努	a yi nu
 阿育魏實	a yu wei shi
 阿妗	a jin
-阿給	a gei
 阿孻	a nai
 阿喱	a li
 阿六	a liu
@@ -132233,7 +132255,6 @@
 不如下次先啦	bu ru xia ci xian la
 不如人意	bu ru ren yi
 不願置評	bu yuan zhi ping
-不給力	bu gei li
 不求有功但求無過	bu qiu you gong dan qiu wu guo
 不愧係	bu kui xi
 𢳂垃圾	pie la ji
@@ -132763,6 +132784,7 @@
 薄血丸	bao xue wan
 薄英英	bao ying ying
 薄絨	bao rong
+薄笠	bao li
 薄褸	bao lv
 薄皮	bao pi
 薄身	bao shen
@@ -133067,10 +133089,7 @@
 叉包	cha bao
 叉切飯	cha qie fan
 叉錯腳	cha cuo jiao
-差錯腳	cha cuo jiao
-蹅錯腳	cha cuo jiao
 差廚	cha chu
-差啲領當喇	cha di ling dang la
 叉電器	cha dian qi
 叉電頭	cha dian tou
 差伙	cha huo
@@ -133365,12 +133384,12 @@
 炒嘢	chao ye
 吵耳	chao er
 炒業	chao ye
-炒粒粒	chao li li
 炒老闆魷魚	chao lao ban you yu
 炒老細魷魚	chao lao xi you yu
 炒孖展	chao ma zhan
 炒埋一碟	chao mai yi die
 炒米餅	chao mi bing
+炒粒粒	chao li li
 炒燶咗	chao nong zuo
 炒餸	chao song
 炒鑊	chao huo
@@ -134050,6 +134069,7 @@
 持笏	chi hu
 辭格	ci ge
 匙羹白	shi geng bai
+持久化	chi jiu hua
 持久和平	chi jiu he ping
 遲幾日	chi ji ri
 茨岡	ci gang
@@ -134089,7 +134109,6 @@
 簽卡	qian ka
 簽牙	qian ya
 簽手冊	qian shou ce
-櫼頭對腳	jian tou dui jiao
 纖維瘤	xian wei liu
 簽證機	qian zheng ji
 簽咗	qian zuo
@@ -134556,7 +134575,6 @@
 牀檐	chuang yan
 牀𢫏	chuang kan
 牀鈴	chuang ling
-藏毛性疾病	cang mao xing ji bing
 牀憑	chuang ping
 牀拼	chuang pin
 牀𩩍	chuang ping
@@ -134723,7 +134741,6 @@
 重秤	zhong cheng
 重稱	zhong cheng
 重𢱕𢱕	zhong da da
-重粒粒	zhong li li
 重立立	zhong li li
 重𣲷𣲷	zhong ni ni
 重案組	zhong an zu
@@ -134771,13 +134788,10 @@
 穿雲箭	chuan yun jian
 穿州過省	chuan zhou guo sheng
 穿咗窿	chuan zuo long
-吋吋貢	cun cun gong
-寸寸貢	cun cun gong
-串得起	chuan de qi
-寸得起	cun de qi
-寸到嘔	cun dao ou
-寸到飛起	cun dao fei qi
-寸到無倫	cun dao wu lun
+吋得起	cun de qi
+吋到嘔	cun dao ou
+吋到飛起	cun dao fei qi
+吋到無倫	cun dao wu lun
 串法	chuan fa
 串膠花	chuan jiao hua
 寸金尺土	cun jin chi tu
@@ -135631,6 +135645,8 @@
 搭倒頭車	da dao tou che
 搭緊車	da jin che
 搭句說話	da ju shuo hua
+答下	da xia
+答一下	da yi xia
 搭橋鋪路	da qiao pu lu
 搭爐	da lu
 答唔切	da wu qie
@@ -138895,7 +138911,7 @@
 咁差	gan cha
 咁遲	gan chi
 咁似	gan shi
-咁串	gan chuan
+咁吋	gan cun
 咁大膽	gan da dan
 咁大個仔	gan da ge zai
 咁大陣仗	gan da zhen zhang
@@ -138991,6 +139007,7 @@
 近光燈	jin guang deng
 近身妹	jin shen mei
 更生人士	geng sheng ren shi
+更新時	geng xin shi
 更正錯誤	geng zheng cuo wu
 梗板	geng ban
 梗窗	geng chuang
@@ -139058,7 +139075,6 @@
 吃口吃舌	chi kou chi she
 趷起	ke qi
 趷起身	ke qi shen
-趷起手指公	ke qi shou zhi gong
 趷起條尾	ke qi tiao wei
 趌開	ji kai
 趷路	ke lu
@@ -139710,6 +139726,7 @@
 腳掣	jiao che
 腳枕	jiao zhen
 腳震震	jiao zhen zhen
+腳指公	jiao zhi gong
 腳趾公	jiao zhi gong
 腳趾罅	jiao zhi xia
 腳趾尾	jiao zhi wei
@@ -140848,6 +140865,7 @@
 夏威夷裇	xia wei yi xu
 下位者	xia wei zhe
 夏節	xia jie
+下載時	xia zai shi
 下莊	xia zhuang
 揩邊	kai bian
 揩邊瓣	kai bian ban
@@ -141364,6 +141382,7 @@
 行政署	xing zheng shu
 行政總廚	xing zheng zong chu
 幸存者	xing cun zhe
+幸福噉	xing fu dan
 杏加橙	xing jia cheng
 悻悻離去	xing xing li qu
 杏仁餅	xing ren bing
@@ -141704,6 +141723,8 @@
 去嫽	qu liao
 去唔去	qu wu qu
 去賣鹹鴨蛋	qu mai xian ya dan
+去尾法	qu wei fa
+去美髮	qu mei fa
 去你	qu ni
 去皮重	qu pi zhong
 去片	qu pian
@@ -142266,6 +142287,7 @@
 好唱口	hao chang kou
 好長遠	hao zhang yuan
 好彩數	hao cai shu
+好吋	hao cun
 好大雨	hao da yu
 好大食	hao da shi
 好大數	hao da shu
@@ -142518,6 +142540,7 @@
 孔武	kong wu
 孔雀女	kong que nv
 空開	kong kai
+空一格	kong yi ge
 控規	kong gui
 哄埋	hong mai
 哄笑	hong xiao
@@ -142597,6 +142620,7 @@
 洪水橋	hong shui qiao
 紅隧	hong sui
 洪聖	hong sheng
+虹銷雨霽	hong xiao yu ji
 紅鬚軍師	hong xu jun shi
 紅薯粉	hong shu fen
 紅薯葉	hong shu ye
@@ -143631,6 +143655,7 @@
 有着數	you zhe shu
 有早知冇乞兒	you zao zhi mao qi er
 有粥食粥有飯食飯	you zhou shi zhou you fan shi fan
+右髀	you bi
 又帶	you dai
 右對齊	you dui qi
 又改	you gai
@@ -144447,12 +144472,12 @@
 育兒袋	yu er dai
 浴液	yu ye
 浴球	yu qiu
-肉粒	rou li
 育齡期	yu ling qi
 肉麻骨痹	rou ma gu bi
 玉米赤霉烯酮	yu mi chi mei xi tong
 玉米卷	yu mi juan
 肉沫	rou mo
+肉粒	rou li
 肉眼牛扒	rou yan niu ba
 肉眼扒	rou yan ba
 浴屏	yu ping
@@ -144500,6 +144525,7 @@
 熔毀	rong hui
 庸脂俗粉	yong zhi su fen
 勇往前進	yong wang qian jin
+用錯咗	yong cuo zuo
 用得其所	yong de qi suo
 用典	yong dian
 用個屁	yong ge pi
@@ -144551,6 +144577,7 @@
 娛記	yu ji
 魚具	yu ju
 愉景灣	yu jing wan
+如估	ru gu
 于歸之喜	yu gui zhi xi
 如果係	ru guo xi
 魚蝦大順	yu xia da shun
@@ -144772,9 +144799,9 @@
 原子杯	yuan zi bei
 原子褲	yuan zi ku
 原子印	yuan zi yin
-原子粒	yuan zi li
 原子襪	yuan zi wa
 原子物理學	yuan zi wu li xue
+原子粒	yuan zi li
 完整包	wan zheng bao
 元組	yuan zu
 原盅	yuan zhong
@@ -144850,6 +144877,7 @@
 越南航空	yue nan hang kong
 越諗越火滾	yue shen yue huo gun
 閱片	yue pian
+粵配	yue pei
 粵西	yue xi
 越秀公園站	yue xiu gong yuan zhan
 越秀山	yue xiu shan
@@ -144982,7 +145010,6 @@
 給下	gei xia
 吸入劑	xi ru ji
 給來	gei lai
-給你點顏色看看	gei ni dian yan se kan kan
 吸溼劑	xi shi ji
 扱實隻蓋	xi shi zhi gai
 扱手	xi shou
@@ -146334,6 +146361,7 @@
 籮底橙	luo di cheng
 籮底桔	luo di ju
 羅斗	luo dou
+羅非	luo fei
 羅庚	luo geng
 鑼機	luo ji
 羅記	luo ji
@@ -148507,7 +148535,6 @@
 忙時	mang shi
 網管網	wang guan wang
 網口	wang kou
-網紅	wang hong
 網頁版	wang ye ban
 網約	wang yue
 網約車	wang yue che
@@ -148775,6 +148802,7 @@
 冇意思	mao yi si
 冇耳性	mao er xing
 冇耳聽	mao er ting
+冇義務	mao yi wu
 冇異常	mao yi chang
 冇掩雞籠	mao yan ji long
 冇研究	mao yan jiu
@@ -149772,6 +149800,7 @@
 眼距	yan ju
 眼距寬	yan ju kuan
 眼距窄	yan ju zhai
+眼瓊瓊	yan qiong qiong
 眼淚水	yan lei shui
 眼睩睩	yan lu lu
 眼眉毛	yan mei mao
@@ -150469,6 +150498,7 @@
 安培表	an pei biao
 安省	an sheng
 安士	an shi
+安裝時	an zhuang shi
 安裝字體	an zhuang zi ti
 按診	an zhen
 按時間	an shi jian
@@ -150881,7 +150911,6 @@
 普利托里亞	pu li tuo li ya
 普魯斯特	pu lu si te
 譜譜摸摸	pu pu mo mo
-譜氏	pu shi
 普通秋沙鴨	pu tong qiu sha ya
 普通翠鳥	pu tong cui niao
 普通潛鳥	pu tong qian niao
@@ -151874,7 +151903,6 @@
 身驕肉貴	shen jiao rou gui
 身高馬大	shen gao ma da
 新古典	xin gu dian
-新官上場整色水	xin guan shang chang zheng se shui
 新系統	xin xi tong
 身痕	shen hen
 新興經濟	xin xing jing ji
@@ -152371,6 +152399,7 @@
 卸力	xie li
 赦令	she ling
 舍堂	she tang
+卸載時	xie zai shi
 蛇車	she che
 蛇尺	she chi
 蛇蟲鼠蟻	she chong shu yi
@@ -152981,7 +153010,6 @@
 私私縮縮	si si suo suo
 私縮	si suo
 獅頭鵝	shi tou e
-斯臺普斯	si tai pu si
 司徒雷登	si tu lei deng
 司徒華	si tu hua
 施襲	shi xi
@@ -153302,11 +153330,8 @@
 食人唔𦧲骨	shi ren wu luo gu
 食人隻車	shi ren zhi che
 食人俗	shi ren su
-食嘢打背脊落	shi ye da bei ji luo
 食嘢唔做嘢	shi ye wu zuo ye
 食厭咗	shi yan zuo
-食鹽多過你食米	shi yan duo guo ni shi mi
-食鹽仲多過你食米	shi yan zhong duo guo ni shi mi
 食菸仔	shi yan zai
 食蓮子羹	shi lian zi geng
 食螺絲	shi luo si
@@ -153703,7 +153728,7 @@
 燒燬	shao hui
 燒黃紙	shao huang zhi
 消滯	xiao zhi
-燒紙紥	shao zhi za
+燒紙紮	shao zhi za
 消災避邪	xiao zai bi xie
 燒豬肉	shao zhu rou
 小鷗	xiao ou
@@ -154200,6 +154225,8 @@
 縮微平片	suo wei ping pian
 縮排	suo pai
 縮皮	suo pi
+縮沙仁	suo sha ren
+縮沙走人	suo sha zou ren
 縮水樓	suo shui lou
 縮時攝影	suo shi she ying
 鷫鸘	su shuang
@@ -155747,8 +155774,6 @@
 玩燈籠	wan deng long
 玩點數	wan dian shu
 玩到底	wan dao di
-玩到興高采烈	wan dao xing gao cai lie
-玩到㷫烚烚	wan dao qing xia xia
 玩到盡	wan dao jin
 玩膠	wan jiao
 挽下手	wan xia shou
@@ -156070,6 +156095,7 @@
 云閃付	yun shan fu
 云城	yun cheng
 雲城區	yun cheng qu
+雲銷雨霽	yun xiao yu ji
 暈船浪	yun chuan lang
 魂頭	hun tou
 暈頭暈腦	yun tou yun nao
@@ -156440,6 +156466,8 @@
 回本菜	hui ben cai
 回巢	hui chao
 回腸盪氣	hui chang dang qi
+回答下	hui da xia
+回答一下	hui da yi xia
 回答唔到	hui da wu dao
 回袋	hui dai
 回蕩	hui dang
@@ -156761,8 +156789,7 @@
 紮歐紮翁	za ou za weng
 紮辮	za bian
 扎帶	zha dai
-紥粉	za fen
-紥腳	za jiao
+紮粉	za fen
 紮腳布	za jiao bu
 扎腳婆	zha jiao po
 紮腳婆	za jiao po
@@ -156773,12 +156800,11 @@
 紮馬	za ma
 札碼字	zha ma zi
 扎炮	zha pao
-紥炮	za pao
 紮炮	za pao
 扎破	zha po
 紮晒馬	za shai ma
 扎實推進	zha shi tui jin
-紥蹄	za ti
+紮蹄	za ti
 扎鐵	zha tie
 扎扎實實	zha zha shi shi
 扎扎跳	zha zha tiao
@@ -157522,6 +157548,8 @@
 只曉	zhi xiao
 只曉得	zhi xiao de
 只可以講	zhi ke yi jiang
+只可以喺	zhi ke yi xi
+只可以係	zhi ke yi xi
 只可以話	zhi ke yi hua
 只可以話係	zhi ke yi hua xi
 子罕	zi han
@@ -157728,11 +157756,6 @@
 詹瑞文	zhan rui wen
 詹遜	zhan xun
 占士邦	zhan shi bang
-尖頭對腳	jian tou dui jiao
-尖頭倒腳	jian tou dao jiao
-尖頭到腳	jian tou dao jiao
-櫼頭倒腳	jian tou dao jiao
-櫼頭到腳	jian tou dao jiao
 尖頭鱥	jian tou gui
 尖頭佬	jian tou lao
 尖窄	jian zhai
@@ -157847,7 +157870,6 @@
 整資料	zheng zi liao
 整整下	zheng zheng xia
 整整浸浸	zheng zheng jin jin
-整咗	zheng zuo
 正版碟	zheng ban die
 正詞法	zheng ci fa
 正誕	zheng dan
@@ -158007,6 +158029,7 @@
 𡁻完唱	zhao wan chang
 𡁻完鬆	zhao wan song
 𡁻頭	zhao tou
+左髀	zuo bi
 阻差辦公	zu cha ban gong
 左揪右揪	zuo jiu you jiu
 阻遲	zu chi
@@ -162487,7 +162510,6 @@
 爮	pao
 狍	pao
 鑤	bao
-睤	bi
 穦	pin
 馪	pin
 喯	pen
@@ -164564,6 +164586,8 @@
 佢來	qu lai
 佢來自	qu lai zi
 返緊來	fan jin lai
+暫時來講	zan shi lai jiang
+相對來講	xiang dui lai jiang
 逼過嚟	bi guo li
 逼嚟逼去	bi li bi qu
 邊個嚟㗎	bian ge li jia
@@ -164797,6 +164821,8 @@
 佢嚟	qu li
 佢嚟自	qu li zi
 返緊嚟	fan jin li
+暫時嚟講	zan shi li jiang
+相對嚟講	xiang dui li jiang
 啞巴喫黃連	ya ba chi huang lian
 白喫	bai chi
 白喫白喝	bai chi bai he
@@ -167465,6 +167491,7 @@
 不一會	bu yi hui
 不遠	bu yuan
 不遠了	bu yuan le
+不給力	bu gei li
 不愧是	bu kui shi
 不愧是你	bu kui shi ni
 不愧是我	bu kui shi wo
@@ -167497,6 +167524,7 @@
 不怎麼	bu zen me
 不怎麼樣	bu zen me yang
 不就	bu jiu
+不折騰	bu zhe teng
 拔涼拔涼	ba liang ba liang
 拔腿就跑	ba tui jiu pao
 比不上	bi bu shang
@@ -167614,13 +167642,14 @@
 蹬鼻子上臉	deng bi zi shang lian
 兜圈子	dou quan zi
 逗悶子	dou men zi
-㨃人	dui ren
 㨃臉	dui lian
 㨃我	dui wo
 對不上	dui bu shang
 對勁	dui jin
 對這	dui zhe
 對這個	dui zhe ge
+的地方	de di fang
+的時候	de shi hou
 的是	de shi
 電腦桌	dian nao zhuo
 定調子	ding diao zi
@@ -167666,6 +167695,7 @@
 房牙子	fang ya zi
 斧子	fu zi
 脯子	pu zi
+富哥	fu ge
 灰不喇唧	hui bu la ji
 灰不溜丟	hui bu liu diu
 灰頭土臉	hui tou tu lian
@@ -167752,6 +167782,7 @@
 孩子們	hai zi men
 掐死	qia si
 掐算	qia suan
+掐頭去尾	qia tou qu wei
 掐斷	qia duan
 掐住	qia zhu
 兮兮	xi xi
@@ -167777,6 +167808,7 @@
 很像	hen xiang
 行不行	xing bu xing
 行了	xing le
+幸福地	xing fu di
 瞎掰	xia bai
 瞎逛	xia guang
 瞎弄	xia nong
@@ -167786,6 +167818,7 @@
 瞎編	xia bian
 瞎編亂造	xia bian luan zao
 瞎拼	xia pin
+瞎折騰	xia zhe teng
 嘿嘿	hei hei
 喜不喜歡	xi bu xi huan
 氣暈	qi yun
@@ -167913,6 +167946,15 @@
 給到我	gei dao wo
 給到他	gei dao ta
 給到她	gei dao ta
+給力	gei li
+給你	gei ni
+給你們	gei ni men
+給我	gei wo
+給我們	gei wo men
+給他	gei ta
+給她	gei ta
+給他們	gei ta men
+給她們	gei ta men
 扣帽子	kou mao zi
 翹拇指	qiao mu zhi
 恪盡職守	ke jin zhi shou
@@ -168151,6 +168193,8 @@
 撒謊	sa huang
 撒手閉眼	sa shou bi yan
 撒手不管	sa shou bu guan
+使勁	shi jin
+使勁折騰	shi jin zhe teng
 心疼	xin teng
 新冠	xin guan
 新冠病毒	xin guan bing du
@@ -168406,6 +168450,7 @@
 整一整	zheng yi zheng
 靜悄悄	jing qiao qiao
 接碴	jie cha
+折騰	zhe teng
 坐着	zuo zhe
 坐着說話	zuo zhe shuo hua
 張大	zhang da
@@ -168673,6 +168718,7 @@
 李瑞環	li rui huan
 李舜臣	li shun chen
 李司棋	li si qi
+李師師	li shi shi
 李氏力場	li shi li chang
 李氏力牆	li shi li qiang
 李先念	li xian nian
@@ -169245,6 +169291,7 @@
 鄭欽文	zheng qin wen
 梓渝	zi yu
 展軒	zhan xuan
+趙本山	zhao ben shan
 趙晴	zhao qing
 趙今麥	zhao jin mai
 趙林山	zhao lin shan
@@ -169279,6 +169326,7 @@
 蔣欣	jiang xin
 蔣勤勤	jiang qin qin
 蔣龍	jiang long
+蔣萬安	jiang wan an
 莊達菲	zhuang da fei
 祝緒丹	zhu xu dan
 朱一龍	zhu yi long
@@ -169660,6 +169708,7 @@
 大般涅槃經	da ban nie pan jing
 大安的列斯	da an de lie si
 大安的列斯羣島	da an de lie si qun dao
+丹布朗	dan bu lang
 達喀爾	da ka er
 達爾富爾	da er fu er
 達爾福爾	da er fu er
@@ -170721,9 +170770,11 @@
 冧巴	lin ba
 冧歌	lin ge
 冧女	lin nv
+芒果	mang guo
 沙冧	sha lin
 鮮菇冧	xian gu lin
 冧佢	lin qu
+迫力	po li
 腼腆	mian tian
 吔屎	ye shi
 吔屎啦	ye shi la
@@ -170771,6 +170822,8 @@
 騰訊雲	teng xun yun
 阿里雲	a li yun
 攜程	xie cheng
+千問	qian wen
+剪映	jian ying
 甄嬛	zhen huan
 甄嬛傳	zhen huan zhuan
 年度摯愛	nian du zhi ai
@@ -170795,11 +170848,20 @@
 閃身步	shan shen bu
 奶龍	nai long
 奶蛙	nai wa
+陪玩	pei wan
+準時寶	zhun shi bao
+張雪	zhang xue
+張雪峯	zhang xue feng
+巧樂茲	qiao le zi
 低精力	di jing li
 低精力人羣	di jing li ren qun
+小饞貓	xiao chan mao
+投餵	tou wei
 變現	bian xian
+匪諜	fei die
 美妝	mei zhuang
 美妝博主	mei zhuang bo zhu
+頂美	ding mei
 女拳	nv quan
 男拳	nan quan
 骨格清奇	gu ge qing qi
@@ -170835,6 +170897,7 @@
 𲘥	mang
 𤶠	cha
 𫥋	gen
+𧻴	lang
 好𫥋	hao gen
 數罟	cu gu
 蜡祭	zha ji
@@ -170859,9 +170922,13 @@
 顏值	yan zhi
 細糠	xi kang
 嫩糠	nen kang
+甩幀	shuai zheng
 何意味	he yi wei
 鬆弛感	song chi gan
 邊界感	bian jie gan
+儀式感	yi shi gan
+幸福感	xing fu gan
+情緒價值	qing xu jia zhi
 高智	gao zhi
 高智感	gao zhi gan
 可鹽可甜	ke yan ke tian
@@ -171498,6 +171565,7 @@
 會計師	kuai ji shi
 咖喱	ga li
 長年	chang nian
+暫停	zhan ting
 摘	zhe
 怯	que
 行家	hang jia
@@ -171519,6 +171587,7 @@
 弟	ti
 且	ju
 且	qu
+混淆	hun yao
 肋	lei
 跛	bi
 窟	jiao
@@ -171875,7 +171944,6 @@
 脈	mo
 那邊	nei bian
 剎那間	cha na jian
-紥	zha
 謎	mei
 穿着	chuan zhuo
 嚓	cha
@@ -172007,7 +172075,6 @@
 工行	gong hang
 就得	jiu dei
 屏	bing
-吶	ne
 長春	chang chun
 布什	bu shi
 建行	jian hang
@@ -172087,6 +172154,7 @@
 長期以來	chang qi yi lai
 銀行業	yin hang ye
 堵塞	du se
+吶	ne
 藏族	zang zu
 用不着	yong bu zhao
 退還	tui huan
@@ -172323,6 +172391,8 @@
 丼	dong
 殆	tai
 吃	ji
+煠	ye
+烚	qia
 藏青	zang qing
 藏藍	zang lan
 拎	ling
@@ -172368,6 +172438,7 @@
 嗯嗯	en en
 厹	qiu
 欸	ei
+紥	zha
 浜	bin
 浜	pin
 嗒	ta
@@ -175637,7 +175708,6 @@
 蝃	zhuo
 萐	jie
 籔	shu
-烚	qia
 槩	kai
 栵	li
 彍	heng
@@ -176036,7 +176106,6 @@
 苀	kang
 胻	hang
 胻	xing
-煠	ye
 潫	yuan
 梀	cu
 徛	qi

@@ -607,6 +607,7 @@ clashx	ClashX
 adhd	ADHD
 agent	agent
 agents	agents
+apec	APEC
 auth	auth
 bb	BB
 bbc	BBC
@@ -619,6 +620,7 @@ codebase	codebase
 codebases	codebases
 genz	Gen Z
 goodman	Goodman
+ing	ing
 io	io
 lgbt	LGBT
 lgbtq	LGBTQ
@@ -15299,3 +15301,4 @@ fable	fable
 opus	opus
 sonnet	sonnet
 otter	otter
+sakura	sakura
